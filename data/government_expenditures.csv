@@ -1,0 +1,1314 @@
+﻿"NFGOVQ_ITEM","Item","NFGOVQ_UNIT","Unit","NFGOVQ_ADJ","Adjustment","FREQUENCY","Frequency","TIME","Time","Value","Flag Codes","Flags"
+"OOR","Other receipts","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2022-Q3","2022Q3",6.9,,
+"OOR","Other receipts","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2023-Q3","2023Q3",10.9,,
+"OOR","Other receipts","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2025-Q2","2025Q2",3.8,"P","Provisional"
+"OOR","Other receipts","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2023-Q2","2023Q2",8.1,,
+"OOR","Other receipts","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2024-Q2","2024Q2",4.6,"P","Provisional"
+"OOR","Other receipts","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2025-Q1","2025Q1",2.6,"P","Provisional"
+"OOR","Other receipts","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2022-Q4","2022Q4",12.9,,
+"OOR","Other receipts","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2023-Q1","2023Q1",9.3,,
+"OOR","Other receipts","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2023-Q4","2023Q4",6.4,,
+"OOR","Other receipts","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2024-Q1","2024Q1",7.4,"P","Provisional"
+"OOR","Other receipts","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2024-Q3","2024Q3",6.2,"P","Provisional"
+"OOR","Other receipts","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2024-Q4","2024Q4",4.7,"P","Provisional"
+"OOR","Other receipts","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2025-Q3","2025Q3",3.8,"P","Provisional"
+"INT_R","Received interests","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q3","2022Q3",396.7,,
+"INT_R","Received interests","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q3","2023Q3",820.4,,
+"INT_R","Received interests","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q2","2025Q2",866.9,"P","Provisional"
+"INT_R","Received interests","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q2","2023Q2",706.5,,
+"INT_R","Received interests","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q2","2024Q2",943.4,"P","Provisional"
+"INT_R","Received interests","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q1","2025Q1",875.8,"P","Provisional"
+"INT_R","Received interests","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q4","2022Q4",515.5,,
+"INT_R","Received interests","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q1","2023Q1",604.2,,
+"INT_R","Received interests","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q4","2023Q4",869.8,,
+"INT_R","Received interests","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q1","2024Q1",905,"P","Provisional"
+"INT_R","Received interests","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q3","2024Q3",927.8,"P","Provisional"
+"INT_R","Received interests","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q4","2024Q4",905.5,"P","Provisional"
+"INT_R","Received interests","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q3","2025Q3",858.8,"P","Provisional"
+"DTX_I","Households","A","Millions of euro","N","Gross data","Q","Quarterly","2022-Q3","2022Q3",13452.3,,
+"DTX_I","Households","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q3","2023Q3",14504.8,,
+"DTX_I","Households","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q2","2025Q2",24181.6,"P","Provisional"
+"DTX_I","Households","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q2","2023Q2",22733.9,,
+"DTX_I","Households","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q2","2024Q2",23822.5,"P","Provisional"
+"DTX_I","Households","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q1","2025Q1",16058,"P","Provisional"
+"DTX_I","Households","A","Millions of euro","N","Gross data","Q","Quarterly","2022-Q4","2022Q4",18864.4,,
+"DTX_I","Households","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q1","2023Q1",14500.7,,
+"DTX_I","Households","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q4","2023Q4",19695.4,,
+"DTX_I","Households","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q1","2024Q1",15638.4,"P","Provisional"
+"DTX_I","Households","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q3","2024Q3",14831.4,"P","Provisional"
+"DTX_I","Households","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q4","2024Q4",21288.9,"P","Provisional"
+"DTX_I","Households","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q3","2025Q3",15512.4,"P","Provisional"
+"1CE","Current expenses excluding interest charges","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q3","2022Q3",67311.1,,
+"1CE","Current expenses excluding interest charges","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q3","2023Q3",70979.6,,
+"1CE","Current expenses excluding interest charges","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q2","2025Q2",76749.5,"P","Provisional"
+"1CE","Current expenses excluding interest charges","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q2","2023Q2",70600.4,,
+"1CE","Current expenses excluding interest charges","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q2","2024Q2",73985.7,"P","Provisional"
+"1CE","Current expenses excluding interest charges","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q1","2025Q1",75497.8,"P","Provisional"
+"1CE","Current expenses excluding interest charges","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q4","2022Q4",68797.3,,
+"1CE","Current expenses excluding interest charges","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q1","2023Q1",69788.5,,
+"1CE","Current expenses excluding interest charges","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q4","2023Q4",71717.8,,
+"1CE","Current expenses excluding interest charges","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q1","2024Q1",72778.5,"P","Provisional"
+"1CE","Current expenses excluding interest charges","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q3","2024Q3",74431.2,"P","Provisional"
+"1CE","Current expenses excluding interest charges","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q4","2024Q4",75107.3,"P","Provisional"
+"1CE","Current expenses excluding interest charges","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q3","2025Q3",78078.8,"P","Provisional"
+"SCI","Imputed social contributions","A","Millions of euro","N","Gross data","Q","Quarterly","2022-Q3","2022Q3",3045.7,,
+"SCI","Imputed social contributions","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q3","2023Q3",3276.3,,
+"SCI","Imputed social contributions","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q2","2025Q2",3504.9,"P","Provisional"
+"SCI","Imputed social contributions","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q2","2023Q2",3229.8,,
+"SCI","Imputed social contributions","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q2","2024Q2",3375.5,"P","Provisional"
+"SCI","Imputed social contributions","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q1","2025Q1",3477.5,"P","Provisional"
+"SCI","Imputed social contributions","A","Millions of euro","N","Gross data","Q","Quarterly","2022-Q4","2022Q4",3112.6,,
+"SCI","Imputed social contributions","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q1","2023Q1",3175.2,,
+"SCI","Imputed social contributions","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q4","2023Q4",3314.7,,
+"SCI","Imputed social contributions","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q1","2024Q1",3345.1,"P","Provisional"
+"SCI","Imputed social contributions","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q3","2024Q3",3406.1,"P","Provisional"
+"SCI","Imputed social contributions","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q4","2024Q4",3436.8,"P","Provisional"
+"SCI","Imputed social contributions","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q3","2025Q3",3523.2,"P","Provisional"
+"1CA_O","Capital transfers to other sectors","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q3","2022Q3",1137.9,,
+"1CA_O","Capital transfers to other sectors","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q3","2023Q3",1194.2,,
+"1CA_O","Capital transfers to other sectors","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q2","2025Q2",1393.6,"P","Provisional"
+"1CA_O","Capital transfers to other sectors","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q2","2023Q2",1484.3,,
+"1CA_O","Capital transfers to other sectors","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q2","2024Q2",1436.7,"P","Provisional"
+"1CA_O","Capital transfers to other sectors","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q1","2025Q1",1167.6,"P","Provisional"
+"1CA_O","Capital transfers to other sectors","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q4","2022Q4",1036,,
+"1CA_O","Capital transfers to other sectors","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q1","2023Q1",1324.3,,
+"1CA_O","Capital transfers to other sectors","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q4","2023Q4",1513.8,,
+"1CA_O","Capital transfers to other sectors","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q1","2024Q1",1264.8,"P","Provisional"
+"1CA_O","Capital transfers to other sectors","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q3","2024Q3",1368.8,"P","Provisional"
+"1CA_O","Capital transfers to other sectors","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q4","2024Q4",1561.4,"P","Provisional"
+"1CA_O","Capital transfers to other sectors","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q3","2025Q3",1560.8,"P","Provisional"
+"TOE","Expenditure","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2022-Q3","2022Q3",6,,
+"TOE","Expenditure","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2023-Q3","2023Q3",6.5,,
+"TOE","Expenditure","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2025-Q2","2025Q2",3.6,"P","Provisional"
+"TOE","Expenditure","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2023-Q2","2023Q2",8.7,,
+"TOE","Expenditure","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2024-Q2","2024Q2",5.8,"P","Provisional"
+"TOE","Expenditure","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2025-Q1","2025Q1",3.9,"P","Provisional"
+"TOE","Expenditure","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2022-Q4","2022Q4",10.4,,
+"TOE","Expenditure","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2023-Q1","2023Q1",10.7,,
+"TOE","Expenditure","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2023-Q4","2023Q4",6,,
+"TOE","Expenditure","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2024-Q1","2024Q1",4.6,"P","Provisional"
+"TOE","Expenditure","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2024-Q3","2024Q3",5.6,"P","Provisional"
+"TOE","Expenditure","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2024-Q4","2024Q4",5.5,"P","Provisional"
+"TOE","Expenditure","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2025-Q3","2025Q3",4,"P","Provisional"
+"DTX_C","Corporations","A","Millions of euro","N","Gross data","Q","Quarterly","2022-Q3","2022Q3",3856.9,,
+"DTX_C","Corporations","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q3","2023Q3",4689.7,,
+"DTX_C","Corporations","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q2","2025Q2",9787.2,"P","Provisional"
+"DTX_C","Corporations","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q2","2023Q2",8357.9,,
+"DTX_C","Corporations","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q2","2024Q2",9999.1,"P","Provisional"
+"DTX_C","Corporations","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q1","2025Q1",2624.9,"P","Provisional"
+"DTX_C","Corporations","A","Millions of euro","N","Gross data","Q","Quarterly","2022-Q4","2022Q4",8644.8,,
+"DTX_C","Corporations","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q1","2023Q1",1841.8,,
+"DTX_C","Corporations","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q4","2023Q4",8868.2,,
+"DTX_C","Corporations","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q1","2024Q1",2738.6,"P","Provisional"
+"DTX_C","Corporations","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q3","2024Q3",5135.1,"P","Provisional"
+"DTX_C","Corporations","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q4","2024Q4",9728.8,"P","Provisional"
+"DTX_C","Corporations","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q3","2025Q3",4946.3,"P","Provisional"
+"COE","Compensation of employees","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q3","2022Q3",2.3,,
+"COE","Compensation of employees","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q3","2023Q3",0.6,,
+"COE","Compensation of employees","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q2","2025Q2",1.4,"P","Provisional"
+"COE","Compensation of employees","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q2","2023Q2",0.8,,
+"COE","Compensation of employees","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q2","2024Q2",1.1,"P","Provisional"
+"COE","Compensation of employees","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q1","2025Q1",0.7,"P","Provisional"
+"COE","Compensation of employees","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q4","2022Q4",2,,
+"COE","Compensation of employees","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q1","2023Q1",2.9,,
+"COE","Compensation of employees","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q4","2023Q4",1.2,,
+"COE","Compensation of employees","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q1","2024Q1",1.9,"P","Provisional"
+"COE","Compensation of employees","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q3","2024Q3",1.5,"P","Provisional"
+"COE","Compensation of employees","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q4","2024Q4",0.7,"P","Provisional"
+"COE","Compensation of employees","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q3","2025Q3",0.6,"P","Provisional"
+"1OT_CO","Current transfers to companies","A","Millions of euro","N","Gross data","Q","Quarterly","2022-Q3","2022Q3",62.1,,
+"1OT_CO","Current transfers to companies","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q3","2023Q3",34,,
+"1OT_CO","Current transfers to companies","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q2","2025Q2",37,"P","Provisional"
+"1OT_CO","Current transfers to companies","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q2","2023Q2",36.2,,
+"1OT_CO","Current transfers to companies","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q2","2024Q2",35.8,"P","Provisional"
+"1OT_CO","Current transfers to companies","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q1","2025Q1",36.9,"P","Provisional"
+"1OT_CO","Current transfers to companies","A","Millions of euro","N","Gross data","Q","Quarterly","2022-Q4","2022Q4",45.8,,
+"1OT_CO","Current transfers to companies","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q1","2023Q1",40.1,,
+"1OT_CO","Current transfers to companies","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q4","2023Q4",33.7,,
+"1OT_CO","Current transfers to companies","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q1","2024Q1",34.9,"P","Provisional"
+"1OT_CO","Current transfers to companies","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q3","2024Q3",36.3,"P","Provisional"
+"1OT_CO","Current transfers to companies","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q4","2024Q4",36.2,"P","Provisional"
+"1OT_CO","Current transfers to companies","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q3","2025Q3",37.1,"P","Provisional"
+"1SB","Social benefits","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2022-Q3","2022Q3",7.4,,
+"1SB","Social benefits","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2023-Q3","2023Q3",5.5,,
+"1SB","Social benefits","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2025-Q2","2025Q2",5.1,"P","Provisional"
+"1SB","Social benefits","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2023-Q2","2023Q2",8.1,,
+"1SB","Social benefits","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2024-Q2","2024Q2",6.4,"P","Provisional"
+"1SB","Social benefits","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2025-Q1","2025Q1",5.1,"P","Provisional"
+"1SB","Social benefits","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2022-Q4","2022Q4",10.1,,
+"1SB","Social benefits","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2023-Q1","2023Q1",9.9,,
+"1SB","Social benefits","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2023-Q4","2023Q4",6.1,,
+"1SB","Social benefits","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2024-Q1","2024Q1",4.5,"P","Provisional"
+"1SB","Social benefits","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2024-Q3","2024Q3",7,"P","Provisional"
+"1SB","Social benefits","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2024-Q4","2024Q4",6.3,"P","Provisional"
+"1SB","Social benefits","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2025-Q3","2025Q3",5.1,"P","Provisional"
+"DTX","Direct taxes","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2022-Q3","2022Q3",17.9,,
+"DTX","Direct taxes","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2023-Q3","2023Q3",10.6,,
+"DTX","Direct taxes","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2025-Q2","2025Q2",0.9,"P","Provisional"
+"DTX","Direct taxes","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2023-Q2","2023Q2",9.8,,
+"DTX","Direct taxes","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2024-Q2","2024Q2",8.8,"P","Provisional"
+"DTX","Direct taxes","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2025-Q1","2025Q1",1.8,"P","Provisional"
+"DTX","Direct taxes","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2022-Q4","2022Q4",14.2,,
+"DTX","Direct taxes","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2023-Q1","2023Q1",-3.1,,
+"DTX","Direct taxes","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2023-Q4","2023Q4",3.8,,
+"DTX","Direct taxes","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2024-Q1","2024Q1",12.2,"P","Provisional"
+"DTX","Direct taxes","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2024-Q3","2024Q3",4,"P","Provisional"
+"DTX","Direct taxes","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2024-Q4","2024Q4",8.5,"P","Provisional"
+"DTX","Direct taxes","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2025-Q3","2025Q3",1.4,"P","Provisional"
+"1OT_HH","Current transfers to households","A","Millions of euro","N","Gross data","Q","Quarterly","2022-Q3","2022Q3",1439.9,,
+"1OT_HH","Current transfers to households","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q3","2023Q3",1417.4,,
+"1OT_HH","Current transfers to households","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q2","2025Q2",1202.6,"P","Provisional"
+"1OT_HH","Current transfers to households","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q2","2023Q2",1547.1,,
+"1OT_HH","Current transfers to households","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q2","2024Q2",1196.7,"P","Provisional"
+"1OT_HH","Current transfers to households","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q1","2025Q1",1247.5,"P","Provisional"
+"1OT_HH","Current transfers to households","A","Millions of euro","N","Gross data","Q","Quarterly","2022-Q4","2022Q4",1530.7,,
+"1OT_HH","Current transfers to households","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q1","2023Q1",1652.6,,
+"1OT_HH","Current transfers to households","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q4","2023Q4",1345.2,,
+"1OT_HH","Current transfers to households","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q1","2024Q1",1407.2,"P","Provisional"
+"1OT_HH","Current transfers to households","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q3","2024Q3",1071.1,"P","Provisional"
+"1OT_HH","Current transfers to households","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q4","2024Q4",1086.6,"P","Provisional"
+"1OT_HH","Current transfers to households","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q3","2025Q3",1120.4,"P","Provisional"
+"1SBN","In kind provided by market producers","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q3","2022Q3",11285.2,,
+"1SBN","In kind provided by market producers","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q3","2023Q3",11532.2,,
+"1SBN","In kind provided by market producers","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q2","2025Q2",13013.9,"P","Provisional"
+"1SBN","In kind provided by market producers","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q2","2023Q2",11587.9,,
+"1SBN","In kind provided by market producers","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q2","2024Q2",12205,"P","Provisional"
+"1SBN","In kind provided by market producers","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q1","2025Q1",12705.4,"P","Provisional"
+"1SBN","In kind provided by market producers","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q4","2022Q4",11430,,
+"1SBN","In kind provided by market producers","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q1","2023Q1",11663.4,,
+"1SBN","In kind provided by market producers","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q4","2023Q4",11861.3,,
+"1SBN","In kind provided by market producers","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q1","2024Q1",12014,"P","Provisional"
+"1SBN","In kind provided by market producers","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q3","2024Q3",12382.9,"P","Provisional"
+"1SBN","In kind provided by market producers","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q4","2024Q4",12573.3,"P","Provisional"
+"1SBN","In kind provided by market producers","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q3","2025Q3",13273.5,"P","Provisional"
+"OPI","Other property income","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q3","2022Q3",631,,
+"OPI","Other property income","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q3","2023Q3",640.6,,
+"OPI","Other property income","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q2","2025Q2",708.4,"P","Provisional"
+"OPI","Other property income","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q2","2023Q2",639.6,,
+"OPI","Other property income","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q2","2024Q2",640.5,"P","Provisional"
+"OPI","Other property income","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q1","2025Q1",687.8,"P","Provisional"
+"OPI","Other property income","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q4","2022Q4",635.5,,
+"OPI","Other property income","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q1","2023Q1",637.8,,
+"OPI","Other property income","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q4","2023Q4",641,,
+"OPI","Other property income","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q1","2024Q1",640.7,"P","Provisional"
+"OPI","Other property income","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q3","2024Q3",640.4,"P","Provisional"
+"OPI","Other property income","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q4","2024Q4",640.4,"P","Provisional"
+"OPI","Other property income","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q3","2025Q3",722.1,"P","Provisional"
+"OOE","Other expenditure","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2022-Q3","2022Q3",-3.9,,
+"OOE","Other expenditure","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2023-Q3","2023Q3",3.6,,
+"OOE","Other expenditure","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2025-Q2","2025Q2",-1,"P","Provisional"
+"OOE","Other expenditure","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2023-Q2","2023Q2",4.4,,
+"OOE","Other expenditure","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2024-Q2","2024Q2",2,"P","Provisional"
+"OOE","Other expenditure","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2025-Q1","2025Q1",0.8,"P","Provisional"
+"OOE","Other expenditure","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2022-Q4","2022Q4",4,,
+"OOE","Other expenditure","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2023-Q1","2023Q1",10.4,,
+"OOE","Other expenditure","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2023-Q4","2023Q4",5.4,,
+"OOE","Other expenditure","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2024-Q1","2024Q1",-0.1,"P","Provisional"
+"OOE","Other expenditure","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2024-Q3","2024Q3",-0.1,"P","Provisional"
+"OOE","Other expenditure","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2024-Q4","2024Q4",4.5,"P","Provisional"
+"OOE","Other expenditure","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2025-Q3","2025Q3",1.5,"P","Provisional"
+"INT_C","Interest charges","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2022-Q3","2022Q3",6336.2,,
+"INT_C","Interest charges","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2023-Q3","2023Q3",8514.1,,
+"INT_C","Interest charges","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2025-Q2","2025Q2",7130.3,"P","Provisional"
+"INT_C","Interest charges","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2023-Q2","2023Q2",5468.6,,
+"INT_C","Interest charges","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2024-Q2","2024Q2",6671.9,"P","Provisional"
+"INT_C","Interest charges","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2025-Q1","2025Q1",3494.7,"P","Provisional"
+"INT_C","Interest charges","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2022-Q4","2022Q4",8741.2,,
+"INT_C","Interest charges","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2023-Q1","2023Q1",2597.2,,
+"INT_C","Interest charges","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2023-Q4","2023Q4",11766.8,,
+"INT_C","Interest charges","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2024-Q1","2024Q1",3240.1,"P","Provisional"
+"INT_C","Interest charges","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2024-Q3","2024Q3",10162.6,"P","Provisional"
+"INT_C","Interest charges","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2024-Q4","2024Q4",13723.3,"P","Provisional"
+"INT_C","Interest charges","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2025-Q3","2025Q3",10920.2,"P","Provisional"
+"GSV","Saving, gross","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q3","2022Q3",-2685.6,,
+"GSV","Saving, gross","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q3","2023Q3",-309.5,,
+"GSV","Saving, gross","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q2","2025Q2",-3135.8,"P","Provisional"
+"GSV","Saving, gross","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q2","2023Q2",-1469,,
+"GSV","Saving, gross","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q2","2024Q2",-1630.3,"P","Provisional"
+"GSV","Saving, gross","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q1","2025Q1",-2381.7,"P","Provisional"
+"GSV","Saving, gross","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q4","2022Q4",-1457.6,,
+"GSV","Saving, gross","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q1","2023Q1",-2592,,
+"GSV","Saving, gross","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q4","2023Q4",-1094.4,,
+"GSV","Saving, gross","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q1","2024Q1",-581.8,"P","Provisional"
+"GSV","Saving, gross","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q3","2024Q3",-2077.5,"P","Provisional"
+"GSV","Saving, gross","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q4","2024Q4",-1757.5,"P","Provisional"
+"GSV","Saving, gross","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q3","2025Q3",-4124.5,"P","Provisional"
+"1CA_A","Other net acquisitions of non-financial assets","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q3","2022Q3",180.1,,
+"1CA_A","Other net acquisitions of non-financial assets","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q3","2023Q3",99.6,,
+"1CA_A","Other net acquisitions of non-financial assets","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q2","2025Q2",96.8,"P","Provisional"
+"1CA_A","Other net acquisitions of non-financial assets","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q2","2023Q2",122.5,,
+"1CA_A","Other net acquisitions of non-financial assets","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q2","2024Q2",94.1,"P","Provisional"
+"1CA_A","Other net acquisitions of non-financial assets","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q1","2025Q1",89.2,"P","Provisional"
+"1CA_A","Other net acquisitions of non-financial assets","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q4","2022Q4",167.8,,
+"1CA_A","Other net acquisitions of non-financial assets","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q1","2023Q1",144.4,,
+"1CA_A","Other net acquisitions of non-financial assets","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q4","2023Q4",89.2,,
+"1CA_A","Other net acquisitions of non-financial assets","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q1","2024Q1",87.9,"P","Provisional"
+"1CA_A","Other net acquisitions of non-financial assets","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q3","2024Q3",90.7,"P","Provisional"
+"1CA_A","Other net acquisitions of non-financial assets","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q4","2024Q4",90.8,"P","Provisional"
+"1CA_A","Other net acquisitions of non-financial assets","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q3","2025Q3",93.7,"P","Provisional"
+"1FP","Fiscal and parafiscal receipts","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q3","2022Q3",57984,,
+"1FP","Fiscal and parafiscal receipts","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q3","2023Q3",63770.6,,
+"1FP","Fiscal and parafiscal receipts","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q2","2025Q2",66571.2,"P","Provisional"
+"1FP","Fiscal and parafiscal receipts","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q2","2023Q2",62494.4,,
+"1FP","Fiscal and parafiscal receipts","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q2","2024Q2",65425.3,"P","Provisional"
+"1FP","Fiscal and parafiscal receipts","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q1","2025Q1",66050.9,"P","Provisional"
+"1FP","Fiscal and parafiscal receipts","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q4","2022Q4",60666.7,,
+"1FP","Fiscal and parafiscal receipts","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q1","2023Q1",60539.8,,
+"1FP","Fiscal and parafiscal receipts","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q4","2023Q4",63783.8,,
+"1FP","Fiscal and parafiscal receipts","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q1","2024Q1",65291,"P","Provisional"
+"1FP","Fiscal and parafiscal receipts","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q3","2024Q3",65319.9,"P","Provisional"
+"1FP","Fiscal and parafiscal receipts","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q4","2024Q4",66456.2,"P","Provisional"
+"1FP","Fiscal and parafiscal receipts","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q3","2025Q3",66869.8,"P","Provisional"
+"1SBM","In cash","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q3","2022Q3",24011.9,,
+"1SBM","In cash","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q3","2023Q3",25834.1,,
+"1SBM","In cash","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q2","2025Q2",28385.7,"P","Provisional"
+"1SBM","In cash","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q2","2023Q2",25496.5,,
+"1SBM","In cash","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q2","2024Q2",27181.1,"P","Provisional"
+"1SBM","In cash","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q1","2025Q1",28062.6,"P","Provisional"
+"1SBM","In cash","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q4","2022Q4",24477.4,,
+"1SBM","In cash","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q1","2023Q1",25173.6,,
+"1SBM","In cash","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q4","2023Q4",26267,,
+"1SBM","In cash","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q1","2024Q1",26640.6,"P","Provisional"
+"1SBM","In cash","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q3","2024Q3",27565,"P","Provisional"
+"1SBM","In cash","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q4","2024Q4",27890.6,"P","Provisional"
+"1SBM","In cash","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q3","2025Q3",28671.6,"P","Provisional"
+"TOE","Expenditure","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2022-Q3","2022Q3",216138.4,,
+"TOE","Expenditure","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2023-Q3","2023Q3",234777.4,,
+"TOE","Expenditure","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2025-Q2","2025Q2",172608.2,"P","Provisional"
+"TOE","Expenditure","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2023-Q2","2023Q2",158360.7,,
+"TOE","Expenditure","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2024-Q2","2024Q2",166688.7,"P","Provisional"
+"TOE","Expenditure","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2025-Q1","2025Q1",83963.8,"P","Provisional"
+"TOE","Expenditure","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2022-Q4","2022Q4",294710.8,,
+"TOE","Expenditure","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2023-Q1","2023Q1",77194.8,,
+"TOE","Expenditure","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2023-Q4","2023Q4",318077.7,,
+"TOE","Expenditure","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2024-Q1","2024Q1",80781.8,"P","Provisional"
+"TOE","Expenditure","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2024-Q3","2024Q3",247381.2,"P","Provisional"
+"TOE","Expenditure","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2024-Q4","2024Q4",335287.6,"P","Provisional"
+"TOE","Expenditure","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2025-Q3","2025Q3",257311.3,"P","Provisional"
+"DEF","Net lending (+) / Net borrowing (-)","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q3","2022Q3",-6892,,
+"DEF","Net lending (+) / Net borrowing (-)","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q3","2023Q3",-4922.3,,
+"DEF","Net lending (+) / Net borrowing (-)","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q2","2025Q2",-8024.6,"P","Provisional"
+"DEF","Net lending (+) / Net borrowing (-)","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q2","2023Q2",-6173.9,,
+"DEF","Net lending (+) / Net borrowing (-)","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q2","2024Q2",-6970.8,"P","Provisional"
+"DEF","Net lending (+) / Net borrowing (-)","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q1","2025Q1",-7670.4,"P","Provisional"
+"DEF","Net lending (+) / Net borrowing (-)","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q4","2022Q4",-5212.7,,
+"DEF","Net lending (+) / Net borrowing (-)","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q1","2023Q1",-7041.4,,
+"DEF","Net lending (+) / Net borrowing (-)","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q4","2023Q4",-5997.5,,
+"DEF","Net lending (+) / Net borrowing (-)","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q1","2024Q1",-5473.2,"P","Provisional"
+"DEF","Net lending (+) / Net borrowing (-)","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q3","2024Q3",-7130,"P","Provisional"
+"DEF","Net lending (+) / Net borrowing (-)","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q4","2024Q4",-7483.5,"P","Provisional"
+"DEF","Net lending (+) / Net borrowing (-)","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q3","2025Q3",-9240,"P","Provisional"
+"1CT","Current transfers to the rest of the world (ROW)","A","Millions of euro","N","Gross data","Q","Quarterly","2022-Q3","2022Q3",1526.3,,
+"1CT","Current transfers to the rest of the world (ROW)","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q3","2023Q3",1428.9,,
+"1CT","Current transfers to the rest of the world (ROW)","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q2","2025Q2",1493.7,"P","Provisional"
+"1CT","Current transfers to the rest of the world (ROW)","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q2","2023Q2",1488,,
+"1CT","Current transfers to the rest of the world (ROW)","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q2","2024Q2",1748.2,"P","Provisional"
+"1CT","Current transfers to the rest of the world (ROW)","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q1","2025Q1",1547.7,"P","Provisional"
+"1CT","Current transfers to the rest of the world (ROW)","A","Millions of euro","N","Gross data","Q","Quarterly","2022-Q4","2022Q4",1831.3,,
+"1CT","Current transfers to the rest of the world (ROW)","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q1","2023Q1",1673.8,,
+"1CT","Current transfers to the rest of the world (ROW)","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q4","2023Q4",1632.9,,
+"1CT","Current transfers to the rest of the world (ROW)","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q1","2024Q1",1670.1,"P","Provisional"
+"1CT","Current transfers to the rest of the world (ROW)","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q3","2024Q3",1477,"P","Provisional"
+"1CT","Current transfers to the rest of the world (ROW)","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q4","2024Q4",1933.3,"P","Provisional"
+"1CT","Current transfers to the rest of the world (ROW)","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q3","2025Q3",2015,"P","Provisional"
+"GSV","Saving, gross","A","Millions of euro","N","Gross data","Q","Quarterly","2022-Q3","2022Q3",-6738.6,,
+"GSV","Saving, gross","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q3","2023Q3",-4954.2,,
+"GSV","Saving, gross","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q2","2025Q2",3635.8,"P","Provisional"
+"GSV","Saving, gross","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q2","2023Q2",4323.7,,
+"GSV","Saving, gross","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q2","2024Q2",4778.9,"P","Provisional"
+"GSV","Saving, gross","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q1","2025Q1",-9934.4,"P","Provisional"
+"GSV","Saving, gross","A","Millions of euro","N","Gross data","Q","Quarterly","2022-Q4","2022Q4",3763.3,,
+"GSV","Saving, gross","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q1","2023Q1",-9147.4,,
+"GSV","Saving, gross","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q4","2023Q4",4312.8,,
+"GSV","Saving, gross","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q1","2024Q1",-8488.6,"P","Provisional"
+"GSV","Saving, gross","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q3","2024Q3",-6770.7,"P","Provisional"
+"GSV","Saving, gross","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q4","2024Q4",4432.6,"P","Provisional"
+"GSV","Saving, gross","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q3","2025Q3",-9241.5,"P","Provisional"
+"OOR","Other receipts","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2022-Q3","2022Q3",32503.3,,
+"OOR","Other receipts","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2023-Q3","2023Q3",35549.8,,
+"OOR","Other receipts","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2025-Q2","2025Q2",26525.2,"P","Provisional"
+"OOR","Other receipts","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2023-Q2","2023Q2",24122.4,,
+"OOR","Other receipts","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2024-Q2","2024Q2",25545.2,"P","Provisional"
+"OOR","Other receipts","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2025-Q1","2025Q1",12179.8,"P","Provisional"
+"OOR","Other receipts","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2022-Q4","2022Q4",43556.7,,
+"OOR","Other receipts","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2023-Q1","2023Q1",11048.1,,
+"OOR","Other receipts","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2023-Q4","2023Q4",47312.7,,
+"OOR","Other receipts","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2024-Q1","2024Q1",11867.2,"P","Provisional"
+"OOR","Other receipts","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2024-Q3","2024Q3",37684.2,"P","Provisional"
+"OOR","Other receipts","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2024-Q4","2024Q4",49995.5,"P","Provisional"
+"OOR","Other receipts","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2025-Q3","2025Q3",39111.5,"P","Provisional"
+"CSG","Current sales of produced goods and services","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q3","2022Q3",4383.6,,
+"CSG","Current sales of produced goods and services","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q3","2023Q3",4655.5,,
+"CSG","Current sales of produced goods and services","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q2","2025Q2",5101.6,"P","Provisional"
+"CSG","Current sales of produced goods and services","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q2","2023Q2",4578.3,,
+"CSG","Current sales of produced goods and services","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q2","2024Q2",4914.7,"P","Provisional"
+"CSG","Current sales of produced goods and services","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q1","2025Q1",5063.8,"P","Provisional"
+"CSG","Current sales of produced goods and services","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q4","2022Q4",4459.3,,
+"CSG","Current sales of produced goods and services","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q1","2023Q1",4512.9,,
+"CSG","Current sales of produced goods and services","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q4","2023Q4",4744.6,,
+"CSG","Current sales of produced goods and services","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q1","2024Q1",4845.4,"P","Provisional"
+"CSG","Current sales of produced goods and services","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q3","2024Q3",4952.3,"P","Provisional"
+"CSG","Current sales of produced goods and services","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q4","2024Q4",4958.3,"P","Provisional"
+"CSG","Current sales of produced goods and services","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q3","2025Q3",5126.8,"P","Provisional"
+"TOR","Receipts","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q3","2022Q3",67871.6,,
+"TOR","Receipts","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q3","2023Q3",74732.8,,
+"TOR","Receipts","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q2","2025Q2",78373.2,"P","Provisional"
+"TOR","Receipts","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q2","2023Q2",73153.6,,
+"TOR","Receipts","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q2","2024Q2",76795.8,"P","Provisional"
+"TOR","Receipts","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q1","2025Q1",77672.2,"P","Provisional"
+"TOR","Receipts","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q4","2022Q4",71159.4,,
+"TOR","Receipts","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q1","2023Q1",70984.5,,
+"TOR","Receipts","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q4","2023Q4",75071.8,,
+"TOR","Receipts","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q1","2024Q1",76522.3,"P","Provisional"
+"TOR","Receipts","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q3","2024Q3",76864.6,"P","Provisional"
+"TOR","Receipts","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q4","2024Q4",78047.4,"P","Provisional"
+"TOR","Receipts","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q3","2025Q3",78830.3,"P","Provisional"
+"ITX","Indirect taxes","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q3","2022Q3",17056,,
+"ITX","Indirect taxes","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q3","2023Q3",18437.4,,
+"ITX","Indirect taxes","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q2","2025Q2",18731.5,"P","Provisional"
+"ITX","Indirect taxes","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q2","2023Q2",18100.7,,
+"ITX","Indirect taxes","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q2","2024Q2",18122.7,"P","Provisional"
+"ITX","Indirect taxes","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q1","2025Q1",18526.2,"P","Provisional"
+"ITX","Indirect taxes","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q4","2022Q4",17445.6,,
+"ITX","Indirect taxes","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q1","2023Q1",18453.4,,
+"ITX","Indirect taxes","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q4","2023Q4",18080.1,,
+"ITX","Indirect taxes","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q1","2024Q1",18246.4,"P","Provisional"
+"ITX","Indirect taxes","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q3","2024Q3",18369.1,"P","Provisional"
+"ITX","Indirect taxes","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q4","2024Q4",18343.7,"P","Provisional"
+"ITX","Indirect taxes","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q3","2025Q3",18572.2,"P","Provisional"
+"SCA","Actual social contributions","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2022-Q3","2022Q3",7.2,,
+"SCA","Actual social contributions","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2023-Q3","2023Q3",10,,
+"SCA","Actual social contributions","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2025-Q2","2025Q2",2.3,"P","Provisional"
+"SCA","Actual social contributions","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2023-Q2","2023Q2",8.9,,
+"SCA","Actual social contributions","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2024-Q2","2024Q2",6.3,"P","Provisional"
+"SCA","Actual social contributions","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2025-Q1","2025Q1",2,"P","Provisional"
+"SCA","Actual social contributions","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2022-Q4","2022Q4",10,,
+"SCA","Actual social contributions","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2023-Q1","2023Q1",6.1,,
+"SCA","Actual social contributions","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2023-Q4","2023Q4",8.6,,
+"SCA","Actual social contributions","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2024-Q1","2024Q1",6.5,"P","Provisional"
+"SCA","Actual social contributions","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2024-Q3","2024Q3",3.1,"P","Provisional"
+"SCA","Actual social contributions","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2024-Q4","2024Q4",2.9,"P","Provisional"
+"SCA","Actual social contributions","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2025-Q3","2025Q3",2.3,"P","Provisional"
+"SCA","Actual social contributions","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q3","2022Q3",17860.8,,
+"SCA","Actual social contributions","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q3","2023Q3",19566.7,,
+"SCA","Actual social contributions","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q2","2025Q2",20574,"P","Provisional"
+"SCA","Actual social contributions","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q2","2023Q2",19080.3,,
+"SCA","Actual social contributions","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q2","2024Q2",20165,"P","Provisional"
+"SCA","Actual social contributions","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q1","2025Q1",20414.2,"P","Provisional"
+"SCA","Actual social contributions","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q4","2022Q4",18372,,
+"SCA","Actual social contributions","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q1","2023Q1",18631.1,,
+"SCA","Actual social contributions","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q4","2023Q4",19790.7,,
+"SCA","Actual social contributions","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q1","2024Q1",19967,"P","Provisional"
+"SCA","Actual social contributions","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q3","2024Q3",20179.1,"P","Provisional"
+"SCA","Actual social contributions","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q4","2024Q4",20333.7,"P","Provisional"
+"SCA","Actual social contributions","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q3","2025Q3",20663.8,"P","Provisional"
+"KEX","Capital expenditure","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q3","2022Q3",5251.6,,
+"KEX","Capital expenditure","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q3","2023Q3",5663.1,,
+"KEX","Capital expenditure","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q2","2025Q2",6003.7,"P","Provisional"
+"KEX","Capital expenditure","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q2","2023Q2",5844.9,,
+"KEX","Capital expenditure","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q2","2024Q2",6334.1,"P","Provisional"
+"KEX","Capital expenditure","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q1","2025Q1",6275,"P","Provisional"
+"KEX","Capital expenditure","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q4","2022Q4",5172.4,,
+"KEX","Capital expenditure","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q1","2023Q1",5598.5,,
+"KEX","Capital expenditure","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q4","2023Q4",6118.4,,
+"KEX","Capital expenditure","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q1","2024Q1",5918.3,"P","Provisional"
+"KEX","Capital expenditure","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q3","2024Q3",6106.1,"P","Provisional"
+"KEX","Capital expenditure","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q4","2024Q4",6902.7,"P","Provisional"
+"KEX","Capital expenditure","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q3","2025Q3",6237.2,"P","Provisional"
+"DTX","Direct taxes","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q3","2022Q3",22118.9,,
+"DTX","Direct taxes","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q3","2023Q3",24818.2,,
+"DTX","Direct taxes","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q2","2025Q2",26197.7,"P","Provisional"
+"DTX","Direct taxes","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q2","2023Q2",24278.8,,
+"DTX","Direct taxes","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q2","2024Q2",26102.2,"P","Provisional"
+"DTX","Direct taxes","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q1","2025Q1",26072.5,"P","Provisional"
+"DTX","Direct taxes","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q4","2022Q4",23843.2,,
+"DTX","Direct taxes","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q1","2023Q1",22453.3,,
+"DTX","Direct taxes","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q4","2023Q4",24939.3,,
+"DTX","Direct taxes","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q1","2024Q1",26032.2,"P","Provisional"
+"DTX","Direct taxes","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q3","2024Q3",25700.7,"P","Provisional"
+"DTX","Direct taxes","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q4","2024Q4",26672.9,"P","Provisional"
+"DTX","Direct taxes","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q3","2025Q3",26537.8,"P","Provisional"
+"INT_C","Interest charges","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q3","2022Q3",6.6,,
+"INT_C","Interest charges","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q3","2023Q3",4.5,,
+"INT_C","Interest charges","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q2","2025Q2",2.1,"P","Provisional"
+"INT_C","Interest charges","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q2","2023Q2",9.2,,
+"INT_C","Interest charges","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q2","2024Q2",4.5,"P","Provisional"
+"INT_C","Interest charges","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q1","2025Q1",1.4,"P","Provisional"
+"INT_C","Interest charges","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q4","2022Q4",9.2,,
+"INT_C","Interest charges","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q1","2023Q1",9.9,,
+"INT_C","Interest charges","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q4","2023Q4",7.3,,
+"INT_C","Interest charges","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q1","2024Q1",2,"P","Provisional"
+"INT_C","Interest charges","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q3","2024Q3",0.3,"P","Provisional"
+"INT_C","Interest charges","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q4","2024Q4",1.8,"P","Provisional"
+"INT_C","Interest charges","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q3","2025Q3",3,"P","Provisional"
+"ITX","Indirect taxes","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2022-Q3","2022Q3",0.3,,
+"ITX","Indirect taxes","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2023-Q3","2023Q3",8.5,,
+"ITX","Indirect taxes","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2025-Q2","2025Q2",2.7,"P","Provisional"
+"ITX","Indirect taxes","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2023-Q2","2023Q2",5.7,,
+"ITX","Indirect taxes","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2024-Q2","2024Q2",-0.1,"P","Provisional"
+"ITX","Indirect taxes","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2025-Q1","2025Q1",1.6,"P","Provisional"
+"ITX","Indirect taxes","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2022-Q4","2022Q4",1.5,,
+"ITX","Indirect taxes","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2023-Q1","2023Q1",9.7,,
+"ITX","Indirect taxes","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2023-Q4","2023Q4",3,,
+"ITX","Indirect taxes","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2024-Q1","2024Q1",-1,"P","Provisional"
+"ITX","Indirect taxes","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2024-Q3","2024Q3",-0.2,"P","Provisional"
+"ITX","Indirect taxes","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2024-Q4","2024Q4",1.3,"P","Provisional"
+"ITX","Indirect taxes","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2025-Q3","2025Q3",2,"P","Provisional"
+"TOR","Receipts","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2022-Q3","2022Q3",7.9,,
+"TOR","Receipts","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2023-Q3","2023Q3",9.9,,
+"TOR","Receipts","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2025-Q2","2025Q2",2.2,"P","Provisional"
+"TOR","Receipts","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2023-Q2","2023Q2",8.4,,
+"TOR","Receipts","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2024-Q2","2024Q2",5.6,"P","Provisional"
+"TOR","Receipts","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2025-Q1","2025Q1",2,"P","Provisional"
+"TOR","Receipts","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2022-Q4","2022Q4",9.6,,
+"TOR","Receipts","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2023-Q1","2023Q1",5,,
+"TOR","Receipts","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2023-Q4","2023Q4",5.2,,
+"TOR","Receipts","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2024-Q1","2024Q1",6,"P","Provisional"
+"TOR","Receipts","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2024-Q3","2024Q3",3,"P","Provisional"
+"TOR","Receipts","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2024-Q4","2024Q4",4.8,"P","Provisional"
+"TOR","Receipts","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2025-Q3","2025Q3",2.2,"P","Provisional"
+"PDF","Primary balance","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q3","2022Q3",-4691.1,,
+"PDF","Primary balance","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q3","2023Q3",-1909.7,,
+"PDF","Primary balance","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q2","2025Q2",-4380.2,"P","Provisional"
+"PDF","Primary balance","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q2","2023Q2",-3291.8,,
+"PDF","Primary balance","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q2","2024Q2",-3524.2,"P","Provisional"
+"PDF","Primary balance","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q1","2025Q1",-4100.7,"P","Provisional"
+"PDF","Primary balance","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q4","2022Q4",-2810.4,,
+"PDF","Primary balance","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q1","2023Q1",-4402.4,,
+"PDF","Primary balance","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q4","2023Q4",-2764.4,,
+"PDF","Primary balance","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q1","2024Q1",-2174.6,"P","Provisional"
+"PDF","Primary balance","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q3","2024Q3",-3672.7,"P","Provisional"
+"PDF","Primary balance","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q4","2024Q4",-3962.7,"P","Provisional"
+"PDF","Primary balance","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q3","2025Q3",-5485.7,"P","Provisional"
+"INV","Gross fixed capital formation","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q3","2022Q3",3933.6,,
+"INV","Gross fixed capital formation","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q3","2023Q3",4369.3,,
+"INV","Gross fixed capital formation","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q2","2025Q2",4513.3,"P","Provisional"
+"INV","Gross fixed capital formation","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q2","2023Q2",4238.1,,
+"INV","Gross fixed capital formation","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q2","2024Q2",4803.3,"P","Provisional"
+"INV","Gross fixed capital formation","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q1","2025Q1",5018.2,"P","Provisional"
+"INV","Gross fixed capital formation","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q4","2022Q4",3968.6,,
+"INV","Gross fixed capital formation","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q1","2023Q1",4129.8,,
+"INV","Gross fixed capital formation","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q4","2023Q4",4515.4,,
+"INV","Gross fixed capital formation","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q1","2024Q1",4565.6,"P","Provisional"
+"INV","Gross fixed capital formation","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q3","2024Q3",4646.6,"P","Provisional"
+"INV","Gross fixed capital formation","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q4","2024Q4",5250.5,"P","Provisional"
+"INV","Gross fixed capital formation","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q3","2025Q3",4582.7,"P","Provisional"
+"KTX","Taxes on capital","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q3","2022Q3",948.3,,
+"KTX","Taxes on capital","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q3","2023Q3",948.3,,
+"KTX","Taxes on capital","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q2","2025Q2",1068,"P","Provisional"
+"KTX","Taxes on capital","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q2","2023Q2",1034.6,,
+"KTX","Taxes on capital","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q2","2024Q2",1035.4,"P","Provisional"
+"KTX","Taxes on capital","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q1","2025Q1",1038,"P","Provisional"
+"KTX","Taxes on capital","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q4","2022Q4",1005.9,,
+"KTX","Taxes on capital","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q1","2023Q1",1002,,
+"KTX","Taxes on capital","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q4","2023Q4",973.7,,
+"KTX","Taxes on capital","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q1","2024Q1",1045.4,"P","Provisional"
+"KTX","Taxes on capital","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q3","2024Q3",1071,"P","Provisional"
+"KTX","Taxes on capital","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q4","2024Q4",1105.9,"P","Provisional"
+"KTX","Taxes on capital","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q3","2025Q3",1096,"P","Provisional"
+"1SB","Social benefits","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2022-Q3","2022Q3",103921.1,,
+"1SB","Social benefits","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2023-Q3","2023Q3",112062.4,,
+"1SB","Social benefits","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2025-Q2","2025Q2",83959,"P","Provisional"
+"1SB","Social benefits","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2023-Q2","2023Q2",75775.2,,
+"1SB","Social benefits","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2024-Q2","2024Q2",79915.6,"P","Provisional"
+"1SB","Social benefits","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2025-Q1","2025Q1",40771.2,"P","Provisional"
+"1SB","Social benefits","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2022-Q4","2022Q4",139136.8,,
+"1SB","Social benefits","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2023-Q1","2023Q1",37145.1,,
+"1SB","Social benefits","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2023-Q4","2023Q4",149416,,
+"1SB","Social benefits","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2024-Q1","2024Q1",38801.6,"P","Provisional"
+"1SB","Social benefits","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2024-Q3","2024Q3",118749,"P","Provisional"
+"1SB","Social benefits","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2024-Q4","2024Q4",158452.6,"P","Provisional"
+"1SB","Social benefits","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2025-Q3","2025Q3",124747.3,"P","Provisional"
+"1IC","Intermediate consumption and paid taxes","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q3","2022Q3",6028.2,,
+"1IC","Intermediate consumption and paid taxes","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q3","2023Q3",6456.1,,
+"1IC","Intermediate consumption and paid taxes","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q2","2025Q2",6809,"P","Provisional"
+"1IC","Intermediate consumption and paid taxes","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q2","2023Q2",6381.7,,
+"1IC","Intermediate consumption and paid taxes","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q2","2024Q2",6818.2,"P","Provisional"
+"1IC","Intermediate consumption and paid taxes","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q1","2025Q1",6755.1,"P","Provisional"
+"1IC","Intermediate consumption and paid taxes","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q4","2022Q4",6543.8,,
+"1IC","Intermediate consumption and paid taxes","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q1","2023Q1",6123.4,,
+"1IC","Intermediate consumption and paid taxes","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q4","2023Q4",6481.7,,
+"1IC","Intermediate consumption and paid taxes","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q1","2024Q1",6721.7,"P","Provisional"
+"1IC","Intermediate consumption and paid taxes","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q3","2024Q3",6746.1,"P","Provisional"
+"1IC","Intermediate consumption and paid taxes","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q4","2024Q4",6700.6,"P","Provisional"
+"1IC","Intermediate consumption and paid taxes","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q3","2025Q3",6956.5,"P","Provisional"
+"OPI","Other property income","A","Millions of euro","N","Gross data","Q","Quarterly","2022-Q3","2022Q3",143.5,,
+"OPI","Other property income","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q3","2023Q3",230.6,,
+"OPI","Other property income","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q2","2025Q2",2179.9,"P","Provisional"
+"OPI","Other property income","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q2","2023Q2",1999,,
+"OPI","Other property income","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q2","2024Q2",1895.1,"P","Provisional"
+"OPI","Other property income","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q1","2025Q1",154.4,"P","Provisional"
+"OPI","Other property income","A","Millions of euro","N","Gross data","Q","Quarterly","2022-Q4","2022Q4",238.7,,
+"OPI","Other property income","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q1","2023Q1",153.4,,
+"OPI","Other property income","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q4","2023Q4",176,,
+"OPI","Other property income","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q1","2024Q1",156.1,"P","Provisional"
+"OPI","Other property income","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q3","2024Q3",242.6,"P","Provisional"
+"OPI","Other property income","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q4","2024Q4",268.3,"P","Provisional"
+"OPI","Other property income","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q3","2025Q3",324.2,"P","Provisional"
+"INT_C","Interest charges","A","Millions of euro","N","Gross data","Q","Quarterly","2022-Q3","2022Q3",2237.6,,
+"INT_C","Interest charges","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q3","2023Q3",3045.5,,
+"INT_C","Interest charges","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q2","2025Q2",3635.6,"P","Provisional"
+"INT_C","Interest charges","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q2","2023Q2",2871.4,,
+"INT_C","Interest charges","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q2","2024Q2",3431.8,"P","Provisional"
+"INT_C","Interest charges","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q1","2025Q1",3494.7,"P","Provisional"
+"INT_C","Interest charges","A","Millions of euro","N","Gross data","Q","Quarterly","2022-Q4","2022Q4",2405,,
+"INT_C","Interest charges","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q1","2023Q1",2597.2,,
+"INT_C","Interest charges","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q4","2023Q4",3252.7,,
+"INT_C","Interest charges","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q1","2024Q1",3240.1,"P","Provisional"
+"INT_C","Interest charges","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q3","2024Q3",3490.7,"P","Provisional"
+"INT_C","Interest charges","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q4","2024Q4",3560.7,"P","Provisional"
+"INT_C","Interest charges","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q3","2025Q3",3789.9,"P","Provisional"
+"TOE","Expenditure","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q3","2022Q3",74763.6,,
+"TOE","Expenditure","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q3","2023Q3",79655.1,,
+"TOE","Expenditure","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q2","2025Q2",86397.8,"P","Provisional"
+"TOE","Expenditure","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q2","2023Q2",79327.5,,
+"TOE","Expenditure","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q2","2024Q2",83766.6,"P","Provisional"
+"TOE","Expenditure","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q1","2025Q1",85342.7,"P","Provisional"
+"TOE","Expenditure","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q4","2022Q4",76372.1,,
+"TOE","Expenditure","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q1","2023Q1",78025.8,,
+"TOE","Expenditure","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q4","2023Q4",81069.3,,
+"TOE","Expenditure","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q1","2024Q1",81995.5,"P","Provisional"
+"TOE","Expenditure","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q3","2024Q3",83994.6,"P","Provisional"
+"TOE","Expenditure","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q4","2024Q4",85530.9,"P","Provisional"
+"TOE","Expenditure","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q3","2025Q3",88070.3,"P","Provisional"
+"OOE","Other expenditure","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2022-Q3","2022Q3",39984,,
+"OOE","Other expenditure","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2023-Q3","2023Q3",42402.8,,
+"OOE","Other expenditure","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2025-Q2","2025Q2",28447.6,"P","Provisional"
+"OOE","Other expenditure","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2023-Q2","2023Q2",28472.2,,
+"OOE","Other expenditure","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2024-Q2","2024Q2",28741,"P","Provisional"
+"OOE","Other expenditure","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2025-Q1","2025Q1",14198.3,"P","Provisional"
+"OOE","Other expenditure","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2022-Q4","2022Q4",54625.9,,
+"OOE","Other expenditure","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2023-Q1","2023Q1",14101.4,,
+"OOE","Other expenditure","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2023-Q4","2023Q4",57828.9,,
+"OOE","Other expenditure","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2024-Q1","2024Q1",14085.6,"P","Provisional"
+"OOE","Other expenditure","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2024-Q3","2024Q3",42658.2,"P","Provisional"
+"OOE","Other expenditure","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2024-Q4","2024Q4",58782.7,"P","Provisional"
+"OOE","Other expenditure","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2025-Q3","2025Q3",43314.7,"P","Provisional"
+"CAO","Capital transfers from other sectors","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q3","2022Q3",231.1,,
+"CAO","Capital transfers from other sectors","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q3","2023Q3",239.3,,
+"CAO","Capital transfers from other sectors","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q2","2025Q2",214.1,"P","Provisional"
+"CAO","Capital transfers from other sectors","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q2","2023Q2",238.1,,
+"CAO","Capital transfers from other sectors","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q2","2024Q2",124.6,"P","Provisional"
+"CAO","Capital transfers from other sectors","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q1","2025Q1",117.5,"P","Provisional"
+"CAO","Capital transfers from other sectors","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q4","2022Q4",544.9,,
+"CAO","Capital transfers from other sectors","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q1","2023Q1",278.3,,
+"CAO","Capital transfers from other sectors","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q4","2023Q4",387.6,,
+"CAO","Capital transfers from other sectors","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q1","2024Q1",139.4,"P","Provisional"
+"CAO","Capital transfers from other sectors","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q3","2024Q3",153.4,"P","Provisional"
+"CAO","Capital transfers from other sectors","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q4","2024Q4",242.6,"P","Provisional"
+"CAO","Capital transfers from other sectors","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q3","2025Q3",191.4,"P","Provisional"
+"CTE","Subsidies","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q3","2022Q3",5359.6,,
+"CTE","Subsidies","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q3","2023Q3",5597.5,,
+"CTE","Subsidies","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q2","2025Q2",5604.9,"P","Provisional"
+"CTE","Subsidies","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q2","2023Q2",5583.7,,
+"CTE","Subsidies","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q2","2024Q2",5445.2,"P","Provisional"
+"CTE","Subsidies","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q1","2025Q1",5544.4,"P","Provisional"
+"CTE","Subsidies","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q4","2022Q4",5424.3,,
+"CTE","Subsidies","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q1","2023Q1",5526,,
+"CTE","Subsidies","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q4","2023Q4",5567.4,,
+"CTE","Subsidies","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q1","2024Q1",5493.4,"P","Provisional"
+"CTE","Subsidies","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q3","2024Q3",5423,"P","Provisional"
+"CTE","Subsidies","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q4","2024Q4",5426.6,"P","Provisional"
+"CTE","Subsidies","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q3","2025Q3",5645.3,"P","Provisional"
+"1SB","Social benefits","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q3","2022Q3",35297.1,,
+"1SB","Social benefits","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q3","2023Q3",37366.3,,
+"1SB","Social benefits","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q2","2025Q2",41399.7,"P","Provisional"
+"1SB","Social benefits","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q2","2023Q2",37084.4,,
+"1SB","Social benefits","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q2","2024Q2",39386.1,"P","Provisional"
+"1SB","Social benefits","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q1","2025Q1",40768,"P","Provisional"
+"1SB","Social benefits","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q4","2022Q4",35907.4,,
+"1SB","Social benefits","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q1","2023Q1",36837,,
+"1SB","Social benefits","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q4","2023Q4",38128.3,,
+"1SB","Social benefits","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q1","2024Q1",38654.6,"P","Provisional"
+"1SB","Social benefits","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q3","2024Q3",39947.9,"P","Provisional"
+"1SB","Social benefits","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q4","2024Q4",40464,"P","Provisional"
+"1SB","Social benefits","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q3","2025Q3",41945.1,"P","Provisional"
+"COE","Compensation of employees","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2022-Q3","2022Q3",10.9,,
+"COE","Compensation of employees","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2023-Q3","2023Q3",6.4,,
+"COE","Compensation of employees","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2025-Q2","2025Q2",4.3,"P","Provisional"
+"COE","Compensation of employees","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2023-Q2","2023Q2",8.3,,
+"COE","Compensation of employees","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2024-Q2","2024Q2",4.8,"P","Provisional"
+"COE","Compensation of employees","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2025-Q1","2025Q1",4,"P","Provisional"
+"COE","Compensation of employees","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2022-Q4","2022Q4",10.8,,
+"COE","Compensation of employees","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2023-Q1","2023Q1",12.1,,
+"COE","Compensation of employees","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2023-Q4","2023Q4",5.4,,
+"COE","Compensation of employees","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2024-Q1","2024Q1",4.4,"P","Provisional"
+"COE","Compensation of employees","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2024-Q3","2024Q3",5.8,"P","Provisional"
+"COE","Compensation of employees","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2024-Q4","2024Q4",5.2,"P","Provisional"
+"COE","Compensation of employees","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2025-Q3","2025Q3",4,"P","Provisional"
+"1IC","Intermediate consumption and paid taxes","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2022-Q3","2022Q3",13.2,,
+"1IC","Intermediate consumption and paid taxes","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2023-Q3","2023Q3",8.4,,
+"1IC","Intermediate consumption and paid taxes","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2025-Q2","2025Q2",0.4,"P","Provisional"
+"1IC","Intermediate consumption and paid taxes","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2023-Q2","2023Q2",12.2,,
+"1IC","Intermediate consumption and paid taxes","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2024-Q2","2024Q2",8,"P","Provisional"
+"1IC","Intermediate consumption and paid taxes","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2025-Q1","2025Q1",1.6,"P","Provisional"
+"1IC","Intermediate consumption and paid taxes","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2022-Q4","2022Q4",22.1,,
+"1IC","Intermediate consumption and paid taxes","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2023-Q1","2023Q1",6.3,,
+"1IC","Intermediate consumption and paid taxes","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2023-Q4","2023Q4",-0.6,,
+"1IC","Intermediate consumption and paid taxes","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2024-Q1","2024Q1",9.5,"P","Provisional"
+"1IC","Intermediate consumption and paid taxes","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2024-Q3","2024Q3",5.1,"P","Provisional"
+"1IC","Intermediate consumption and paid taxes","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2024-Q4","2024Q4",2.9,"P","Provisional"
+"1IC","Intermediate consumption and paid taxes","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2025-Q3","2025Q3",1.3,"P","Provisional"
+"CUO","Current transfers from other sectors and received subsidies","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q3","2022Q3",1199.6,,
+"CUO","Current transfers from other sectors and received subsidies","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q3","2023Q3",1330,,
+"CUO","Current transfers from other sectors and received subsidies","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q2","2025Q2",1406,"P","Provisional"
+"CUO","Current transfers from other sectors and received subsidies","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q2","2023Q2",1267,,
+"CUO","Current transfers from other sectors and received subsidies","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q2","2024Q2",1371.8,"P","Provisional"
+"CUO","Current transfers from other sectors and received subsidies","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q1","2025Q1",1399,"P","Provisional"
+"CUO","Current transfers from other sectors and received subsidies","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q4","2022Q4",1224.9,,
+"CUO","Current transfers from other sectors and received subsidies","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q1","2023Q1",1236.2,,
+"CUO","Current transfers from other sectors and received subsidies","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q4","2023Q4",1330.4,,
+"CUO","Current transfers from other sectors and received subsidies","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q1","2024Q1",1355.6,"P","Provisional"
+"CUO","Current transfers from other sectors and received subsidies","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q3","2024Q3",1464.7,"P","Provisional"
+"CUO","Current transfers from other sectors and received subsidies","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q4","2024Q4",1407.7,"P","Provisional"
+"CUO","Current transfers from other sectors and received subsidies","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q3","2025Q3",1538,"P","Provisional"
+"1OT_HH","Current transfers to households","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q3","2022Q3",1505.5,,
+"1OT_HH","Current transfers to households","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q3","2023Q3",1485.9,,
+"1OT_HH","Current transfers to households","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q2","2025Q2",1201.8,"P","Provisional"
+"1OT_HH","Current transfers to households","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q2","2023Q2",1548.6,,
+"1OT_HH","Current transfers to households","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q2","2024Q2",1199.3,"P","Provisional"
+"1OT_HH","Current transfers to households","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q1","2025Q1",1132.9,"P","Provisional"
+"1OT_HH","Current transfers to households","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q4","2022Q4",1572.2,,
+"1OT_HH","Current transfers to households","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q1","2023Q1",1538.9,,
+"1OT_HH","Current transfers to households","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q4","2023Q4",1388.8,,
+"1OT_HH","Current transfers to households","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q1","2024Q1",1285.9,"P","Provisional"
+"1OT_HH","Current transfers to households","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q3","2024Q3",1143.5,"P","Provisional"
+"1OT_HH","Current transfers to households","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q4","2024Q4",1132.8,"P","Provisional"
+"1OT_HH","Current transfers to households","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q3","2025Q3",1197.2,"P","Provisional"
+"TOE","Expenditure","A","Millions of euro","N","Gross data","Q","Quarterly","2022-Q3","2022Q3",71731.2,,
+"TOE","Expenditure","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q3","2023Q3",76416.7,,
+"TOE","Expenditure","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q2","2025Q2",88644.4,"P","Provisional"
+"TOE","Expenditure","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q2","2023Q2",81165.9,,
+"TOE","Expenditure","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q2","2024Q2",85906.9,"P","Provisional"
+"TOE","Expenditure","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q1","2025Q1",83963.8,"P","Provisional"
+"TOE","Expenditure","A","Millions of euro","N","Gross data","Q","Quarterly","2022-Q4","2022Q4",78572.4,,
+"TOE","Expenditure","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q1","2023Q1",77194.8,,
+"TOE","Expenditure","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q4","2023Q4",83300.3,,
+"TOE","Expenditure","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q1","2024Q1",80781.8,"P","Provisional"
+"TOE","Expenditure","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q3","2024Q3",80692.5,"P","Provisional"
+"TOE","Expenditure","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q4","2024Q4",87906.4,"P","Provisional"
+"TOE","Expenditure","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q3","2025Q3",84703.1,"P","Provisional"
+"1IC","Intermediate consumption and paid taxes","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2022-Q3","2022Q3",16313.5,,
+"1IC","Intermediate consumption and paid taxes","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2023-Q3","2023Q3",17790,,
+"1IC","Intermediate consumption and paid taxes","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2025-Q2","2025Q2",12650.9,"P","Provisional"
+"1IC","Intermediate consumption and paid taxes","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2023-Q2","2023Q2",11594.2,,
+"1IC","Intermediate consumption and paid taxes","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2024-Q2","2024Q2",12601,"P","Provisional"
+"1IC","Intermediate consumption and paid taxes","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2025-Q1","2025Q1",6010.4,"P","Provisional"
+"1IC","Intermediate consumption and paid taxes","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2022-Q4","2022Q4",24013.4,,
+"1IC","Intermediate consumption and paid taxes","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2023-Q1","2023Q1",5402,,
+"1IC","Intermediate consumption and paid taxes","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2023-Q4","2023Q4",25443,,
+"1IC","Intermediate consumption and paid taxes","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2024-Q1","2024Q1",5916.1,"P","Provisional"
+"1IC","Intermediate consumption and paid taxes","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2024-Q3","2024Q3",19111.6,"P","Provisional"
+"1IC","Intermediate consumption and paid taxes","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2024-Q4","2024Q4",26986.7,"P","Provisional"
+"1IC","Intermediate consumption and paid taxes","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2025-Q3","2025Q3",19365.4,"P","Provisional"
+"DTX_O","Other sectors","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q3","2022Q3",333.6,,
+"DTX_O","Other sectors","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q3","2023Q3",325.7,,
+"DTX_O","Other sectors","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q2","2025Q2",344.4,"P","Provisional"
+"DTX_O","Other sectors","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q2","2023Q2",321.5,,
+"DTX_O","Other sectors","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q2","2024Q2",339,"P","Provisional"
+"DTX_O","Other sectors","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q1","2025Q1",346.9,"P","Provisional"
+"DTX_O","Other sectors","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q4","2022Q4",337.1,,
+"DTX_O","Other sectors","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q1","2023Q1",327.2,,
+"DTX_O","Other sectors","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q4","2023Q4",322.7,,
+"DTX_O","Other sectors","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q1","2024Q1",321.9,"P","Provisional"
+"DTX_O","Other sectors","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q3","2024Q3",327.7,"P","Provisional"
+"DTX_O","Other sectors","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q4","2024Q4",336.5,"P","Provisional"
+"DTX_O","Other sectors","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q3","2025Q3",345.2,"P","Provisional"
+"SCA","Actual social contributions","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2022-Q3","2022Q3",51089.2,,
+"SCA","Actual social contributions","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2023-Q3","2023Q3",55327,,
+"SCA","Actual social contributions","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2025-Q2","2025Q2",40466,"P","Provisional"
+"SCA","Actual social contributions","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2023-Q2","2023Q2",37162.1,,
+"SCA","Actual social contributions","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2024-Q2","2024Q2",39547,"P","Provisional"
+"SCA","Actual social contributions","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2025-Q1","2025Q1",19799.4,"P","Provisional"
+"SCA","Actual social contributions","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2022-Q4","2022Q4",71101.6,,
+"SCA","Actual social contributions","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2023-Q1","2023Q1",18216.9,,
+"SCA","Actual social contributions","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2023-Q4","2023Q4",77069,,
+"SCA","Actual social contributions","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2024-Q1","2024Q1",19408.6,"P","Provisional"
+"SCA","Actual social contributions","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2024-Q3","2024Q3",58269.2,"P","Provisional"
+"SCA","Actual social contributions","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2024-Q4","2024Q4",80644.7,"P","Provisional"
+"SCA","Actual social contributions","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2025-Q3","2025Q3",59607.1,"P","Provisional"
+"1SB","Social benefits","A","Millions of euro","N","Gross data","Q","Quarterly","2022-Q3","2022Q3",34402.6,,
+"1SB","Social benefits","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q3","2023Q3",36287.2,,
+"1SB","Social benefits","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q2","2025Q2",43187.8,"P","Provisional"
+"1SB","Social benefits","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q2","2023Q2",38630.1,,
+"1SB","Social benefits","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q2","2024Q2",41114,"P","Provisional"
+"1SB","Social benefits","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q1","2025Q1",40771.2,"P","Provisional"
+"1SB","Social benefits","A","Millions of euro","N","Gross data","Q","Quarterly","2022-Q4","2022Q4",35215.7,,
+"1SB","Social benefits","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q1","2023Q1",37145.1,,
+"1SB","Social benefits","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q4","2023Q4",37353.6,,
+"1SB","Social benefits","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q1","2024Q1",38801.6,"P","Provisional"
+"1SB","Social benefits","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q3","2024Q3",38833.4,"P","Provisional"
+"1SB","Social benefits","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q4","2024Q4",39703.6,"P","Provisional"
+"1SB","Social benefits","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q3","2025Q3",40788.3,"P","Provisional"
+"1SBM","In cash","A","Millions of euro","N","Gross data","Q","Quarterly","2022-Q3","2022Q3",23538.4,,
+"1SBM","In cash","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q3","2023Q3",25310.2,,
+"1SBM","In cash","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q2","2025Q2",30477.9,"P","Provisional"
+"1SBM","In cash","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q2","2023Q2",27354.1,,
+"1SBM","In cash","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q2","2024Q2",29190.2,"P","Provisional"
+"1SBM","In cash","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q1","2025Q1",27367.7,"P","Provisional"
+"1SBM","In cash","A","Millions of euro","N","Gross data","Q","Quarterly","2022-Q4","2022Q4",23654.1,,
+"1SBM","In cash","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q1","2023Q1",24767.9,,
+"1SBM","In cash","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q4","2023Q4",25339,,
+"1SBM","In cash","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q1","2024Q1",26060.3,"P","Provisional"
+"1SBM","In cash","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q3","2024Q3",27070.6,"P","Provisional"
+"1SBM","In cash","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q4","2024Q4",26956.3,"P","Provisional"
+"1SBM","In cash","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q3","2025Q3",28138.1,"P","Provisional"
+"ITX","Indirect taxes","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2022-Q3","2022Q3",49631.8,,
+"ITX","Indirect taxes","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2023-Q3","2023Q3",53590.7,,
+"ITX","Indirect taxes","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2025-Q2","2025Q2",36384.9,"P","Provisional"
+"ITX","Indirect taxes","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2023-Q2","2023Q2",35630.2,,
+"ITX","Indirect taxes","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2024-Q2","2024Q2",35420.5,"P","Provisional"
+"ITX","Indirect taxes","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2025-Q1","2025Q1",18306.1,"P","Provisional"
+"ITX","Indirect taxes","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2022-Q4","2022Q4",68553,,
+"ITX","Indirect taxes","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2023-Q1","2023Q1",18203.3,,
+"ITX","Indirect taxes","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2023-Q4","2023Q4",73071.5,,
+"ITX","Indirect taxes","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2024-Q1","2024Q1",18014.5,"P","Provisional"
+"ITX","Indirect taxes","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2024-Q3","2024Q3",53343.3,"P","Provisional"
+"ITX","Indirect taxes","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2024-Q4","2024Q4",73081.8,"P","Provisional"
+"ITX","Indirect taxes","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2025-Q3","2025Q3",54415.8,"P","Provisional"
+"TOR","Receipts","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2022-Q3","2022Q3",196603.2,,
+"TOR","Receipts","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2023-Q3","2023Q3",212001.4,,
+"TOR","Receipts","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2025-Q2","2025Q2",156733.3,"P","Provisional"
+"TOR","Receipts","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2023-Q2","2023Q2",145005.6,,
+"TOR","Receipts","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2024-Q2","2024Q2",153380.2,"P","Provisional"
+"TOR","Receipts","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2025-Q1","2025Q1",69261.8,"P","Provisional"
+"TOR","Receipts","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2022-Q4","2022Q4",274494.4,,
+"TOR","Receipts","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2023-Q1","2023Q1",64087.3,,
+"TOR","Receipts","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2023-Q4","2023Q4",293942.7,,
+"TOR","Receipts","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2024-Q1","2024Q1",67929.1,"P","Provisional"
+"TOR","Receipts","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2024-Q3","2024Q3",222375.5,"P","Provisional"
+"TOR","Receipts","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2024-Q4","2024Q4",308230,"P","Provisional"
+"TOR","Receipts","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2025-Q3","2025Q3",227203.7,"P","Provisional"
+"1CE","Current expenses excluding interest charges","A","Millions of euro","N","Gross data","Q","Quarterly","2022-Q3","2022Q3",64434.6,,
+"1CE","Current expenses excluding interest charges","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q3","2023Q3",67918.4,,
+"1CE","Current expenses excluding interest charges","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q2","2025Q2",79097.6,"P","Provisional"
+"1CE","Current expenses excluding interest charges","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q2","2023Q2",72578.7,,
+"1CE","Current expenses excluding interest charges","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q2","2024Q2",76245.7,"P","Provisional"
+"1CE","Current expenses excluding interest charges","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q1","2025Q1",74647.3,"P","Provisional"
+"1CE","Current expenses excluding interest charges","A","Millions of euro","N","Gross data","Q","Quarterly","2022-Q4","2022Q4",70357.6,,
+"1CE","Current expenses excluding interest charges","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q1","2023Q1",69388.7,,
+"1CE","Current expenses excluding interest charges","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q4","2023Q4",73200.7,,
+"1CE","Current expenses excluding interest charges","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q1","2024Q1",72061.7,"P","Provisional"
+"1CE","Current expenses excluding interest charges","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q3","2024Q3",71292,"P","Provisional"
+"1CE","Current expenses excluding interest charges","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q4","2024Q4",76703.9,"P","Provisional"
+"1CE","Current expenses excluding interest charges","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q3","2025Q3",74863.8,"P","Provisional"
+"1SBN","In kind provided by market producers","A","Millions of euro","N","Gross data","Q","Quarterly","2022-Q3","2022Q3",10864.2,,
+"1SBN","In kind provided by market producers","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q3","2023Q3",10977,,
+"1SBN","In kind provided by market producers","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q2","2025Q2",12709.8,"P","Provisional"
+"1SBN","In kind provided by market producers","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q2","2023Q2",11276,,
+"1SBN","In kind provided by market producers","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q2","2024Q2",11923.9,"P","Provisional"
+"1SBN","In kind provided by market producers","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q1","2025Q1",13403.5,"P","Provisional"
+"1SBN","In kind provided by market producers","A","Millions of euro","N","Gross data","Q","Quarterly","2022-Q4","2022Q4",11561.6,,
+"1SBN","In kind provided by market producers","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q1","2023Q1",12377.2,,
+"1SBN","In kind provided by market producers","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q4","2023Q4",12014.6,,
+"1SBN","In kind provided by market producers","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q1","2024Q1",12741.3,"P","Provisional"
+"1SBN","In kind provided by market producers","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q3","2024Q3",11762.8,"P","Provisional"
+"1SBN","In kind provided by market producers","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q4","2024Q4",12747.3,"P","Provisional"
+"1SBN","In kind provided by market producers","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q3","2025Q3",12650.1,"P","Provisional"
+"PDF","Primary balance","A","Millions of euro","N","Gross data","Q","Quarterly","2022-Q3","2022Q3",-8550.2,,
+"PDF","Primary balance","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q3","2023Q3",-6375.4,,
+"PDF","Primary balance","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q2","2025Q2",2462.7,"P","Provisional"
+"PDF","Primary balance","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q2","2023Q2",2623.8,,
+"PDF","Primary balance","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q2","2024Q2",2976,"P","Provisional"
+"PDF","Primary balance","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q1","2025Q1",-11207.2,"P","Provisional"
+"PDF","Primary balance","A","Millions of euro","N","Gross data","Q","Quarterly","2022-Q4","2022Q4",1723.8,,
+"PDF","Primary balance","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q1","2023Q1",-10510.3,,
+"PDF","Primary balance","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q4","2023Q4",1893.6,,
+"PDF","Primary balance","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q1","2024Q1",-9612.6,"P","Provisional"
+"PDF","Primary balance","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q3","2024Q3",-8206.5,"P","Provisional"
+"PDF","Primary balance","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q4","2024Q4",1508.9,"P","Provisional"
+"PDF","Primary balance","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q3","2025Q3",-10442.8,"P","Provisional"
+"COE","Compensation of employees","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q3","2022Q3",17332.4,,
+"COE","Compensation of employees","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q3","2023Q3",18440.6,,
+"COE","Compensation of employees","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q2","2025Q2",20053,"P","Provisional"
+"COE","Compensation of employees","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q2","2023Q2",18330.9,,
+"COE","Compensation of employees","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q2","2024Q2",19212.5,"P","Provisional"
+"COE","Compensation of employees","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q1","2025Q1",19766.4,"P","Provisional"
+"COE","Compensation of employees","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q4","2022Q4",17685.8,,
+"COE","Compensation of employees","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q1","2023Q1",18193.4,,
+"COE","Compensation of employees","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q4","2023Q4",18658.1,,
+"COE","Compensation of employees","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q1","2024Q1",19011.6,"P","Provisional"
+"COE","Compensation of employees","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q3","2024Q3",19493.2,"P","Provisional"
+"COE","Compensation of employees","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q4","2024Q4",19624.9,"P","Provisional"
+"COE","Compensation of employees","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q3","2025Q3",20179.3,"P","Provisional"
+"OOE","Other expenditure","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q3","2022Q3",-1.1,,
+"OOE","Other expenditure","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q3","2023Q3",-1.8,,
+"OOE","Other expenditure","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q2","2025Q2",0.1,"P","Provisional"
+"OOE","Other expenditure","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q2","2023Q2",2.9,,
+"OOE","Other expenditure","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q2","2024Q2",4.2,"P","Provisional"
+"OOE","Other expenditure","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q1","2025Q1",-4.8,"P","Provisional"
+"OOE","Other expenditure","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q4","2022Q4",-0.5,,
+"OOE","Other expenditure","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q1","2023Q1",2.9,,
+"OOE","Other expenditure","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q4","2023Q4",1.3,,
+"OOE","Other expenditure","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q1","2024Q1",-1.8,"P","Provisional"
+"OOE","Other expenditure","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q3","2024Q3",-3.7,"P","Provisional"
+"OOE","Other expenditure","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q4","2024Q4",6.1,"P","Provisional"
+"OOE","Other expenditure","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q3","2025Q3",5.1,"P","Provisional"
+"DTX","Direct taxes","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2022-Q3","2022Q3",63378.9,,
+"DTX","Direct taxes","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2023-Q3","2023Q3",67533.9,,
+"DTX","Direct taxes","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2025-Q2","2025Q2",53357.2,"P","Provisional"
+"DTX","Direct taxes","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2023-Q2","2023Q2",48090.9,,
+"DTX","Direct taxes","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2024-Q2","2024Q2",52867.5,"P","Provisional"
+"DTX","Direct taxes","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2025-Q1","2025Q1",18976.5,"P","Provisional"
+"DTX","Direct taxes","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2022-Q4","2022Q4",91283.1,,
+"DTX","Direct taxes","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2023-Q1","2023Q1",16619,,
+"DTX","Direct taxes","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2023-Q4","2023Q4",96489.5,,
+"DTX","Direct taxes","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2024-Q1","2024Q1",18638.8,"P","Provisional"
+"DTX","Direct taxes","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2024-Q3","2024Q3",73078.8,"P","Provisional"
+"DTX","Direct taxes","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2024-Q4","2024Q4",104508,"P","Provisional"
+"DTX","Direct taxes","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2025-Q3","2025Q3",74069.3,"P","Provisional"
+"COE","Compensation of employees","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2022-Q3","2022Q3",49583.6,,
+"COE","Compensation of employees","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2023-Q3","2023Q3",54008.1,,
+"COE","Compensation of employees","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2025-Q2","2025Q2",40420.4,"P","Provisional"
+"COE","Compensation of employees","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2023-Q2","2023Q2",37050.5,,
+"COE","Compensation of employees","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2024-Q2","2024Q2",38759.2,"P","Provisional"
+"COE","Compensation of employees","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2025-Q1","2025Q1",19489.2,"P","Provisional"
+"COE","Compensation of employees","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2022-Q4","2022Q4",68193.5,,
+"COE","Compensation of employees","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2023-Q1","2023Q1",17949.1,,
+"COE","Compensation of employees","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2023-Q4","2023Q4",73623,,
+"COE","Compensation of employees","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2024-Q1","2024Q1",18738.4,"P","Provisional"
+"COE","Compensation of employees","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2024-Q3","2024Q3",56699.8,"P","Provisional"
+"COE","Compensation of employees","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2024-Q4","2024Q4",77342.3,"P","Provisional"
+"COE","Compensation of employees","C","Millions of euro, cumulated data","N","Gross data","Q","Quarterly","2025-Q3","2025Q3",58963.7,"P","Provisional"
+"1OT_CO","Current transfers to companies","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q3","2022Q3",62.1,,
+"1OT_CO","Current transfers to companies","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q3","2023Q3",34,,
+"1OT_CO","Current transfers to companies","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q2","2025Q2",37,"P","Provisional"
+"1OT_CO","Current transfers to companies","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q2","2023Q2",36.2,,
+"1OT_CO","Current transfers to companies","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q2","2024Q2",35.8,"P","Provisional"
+"1OT_CO","Current transfers to companies","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q1","2025Q1",36.9,"P","Provisional"
+"1OT_CO","Current transfers to companies","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q4","2022Q4",45.8,,
+"1OT_CO","Current transfers to companies","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q1","2023Q1",40.1,,
+"1OT_CO","Current transfers to companies","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q4","2023Q4",33.7,,
+"1OT_CO","Current transfers to companies","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q1","2024Q1",34.9,"P","Provisional"
+"1OT_CO","Current transfers to companies","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q3","2024Q3",36.3,"P","Provisional"
+"1OT_CO","Current transfers to companies","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q4","2024Q4",36.2,"P","Provisional"
+"1OT_CO","Current transfers to companies","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q3","2025Q3",37.1,"P","Provisional"
+"INT_R","Received interests","A","Millions of euro","N","Gross data","Q","Quarterly","2022-Q3","2022Q3",396.7,,
+"INT_R","Received interests","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q3","2023Q3",820.4,,
+"INT_R","Received interests","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q2","2025Q2",866.9,"P","Provisional"
+"INT_R","Received interests","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q2","2023Q2",706.5,,
+"INT_R","Received interests","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q2","2024Q2",943.4,"P","Provisional"
+"INT_R","Received interests","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q1","2025Q1",875.8,"P","Provisional"
+"INT_R","Received interests","A","Millions of euro","N","Gross data","Q","Quarterly","2022-Q4","2022Q4",515.5,,
+"INT_R","Received interests","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q1","2023Q1",604.2,,
+"INT_R","Received interests","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q4","2023Q4",869.8,,
+"INT_R","Received interests","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q1","2024Q1",905,"P","Provisional"
+"INT_R","Received interests","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q3","2024Q3",927.8,"P","Provisional"
+"INT_R","Received interests","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q4","2024Q4",905.5,"P","Provisional"
+"INT_R","Received interests","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q3","2025Q3",858.8,"P","Provisional"
+"DTX_I","Households","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q3","2022Q3",16515.3,,
+"DTX_I","Households","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q3","2023Q3",18043,,
+"DTX_I","Households","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q2","2025Q2",19146.3,"P","Provisional"
+"DTX_I","Households","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q2","2023Q2",17789.8,,
+"DTX_I","Households","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q2","2024Q2",18745.3,"P","Provisional"
+"DTX_I","Households","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q1","2025Q1",19125.3,"P","Provisional"
+"DTX_I","Households","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q4","2022Q4",17583.5,,
+"DTX_I","Households","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q1","2023Q1",17311.3,,
+"DTX_I","Households","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q4","2023Q4",18290.8,,
+"DTX_I","Households","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q1","2024Q1",18657.7,"P","Provisional"
+"DTX_I","Households","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q3","2024Q3",18615.6,"P","Provisional"
+"DTX_I","Households","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q4","2024Q4",19562.6,"P","Provisional"
+"DTX_I","Households","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q3","2025Q3",19562.5,"P","Provisional"
+"1CA_A","Other net acquisitions of non-financial assets","A","Millions of euro","N","Gross data","Q","Quarterly","2022-Q3","2022Q3",180.1,,
+"1CA_A","Other net acquisitions of non-financial assets","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q3","2023Q3",99.6,,
+"1CA_A","Other net acquisitions of non-financial assets","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q2","2025Q2",96.8,"P","Provisional"
+"1CA_A","Other net acquisitions of non-financial assets","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q2","2023Q2",122.5,,
+"1CA_A","Other net acquisitions of non-financial assets","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q2","2024Q2",94.1,"P","Provisional"
+"1CA_A","Other net acquisitions of non-financial assets","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q1","2025Q1",89.2,"P","Provisional"
+"1CA_A","Other net acquisitions of non-financial assets","A","Millions of euro","N","Gross data","Q","Quarterly","2022-Q4","2022Q4",167.8,,
+"1CA_A","Other net acquisitions of non-financial assets","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q1","2023Q1",144.4,,
+"1CA_A","Other net acquisitions of non-financial assets","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q4","2023Q4",89.2,,
+"1CA_A","Other net acquisitions of non-financial assets","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q1","2024Q1",87.9,"P","Provisional"
+"1CA_A","Other net acquisitions of non-financial assets","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q3","2024Q3",90.7,"P","Provisional"
+"1CA_A","Other net acquisitions of non-financial assets","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q4","2024Q4",90.8,"P","Provisional"
+"1CA_A","Other net acquisitions of non-financial assets","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q3","2025Q3",93.7,"P","Provisional"
+"1CA_O","Capital transfers to other sectors","A","Millions of euro","N","Gross data","Q","Quarterly","2022-Q3","2022Q3",998.8,,
+"1CA_O","Capital transfers to other sectors","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q3","2023Q3",1034.9,,
+"1CA_O","Capital transfers to other sectors","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q2","2025Q2",1340.2,"P","Provisional"
+"1CA_O","Capital transfers to other sectors","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q2","2023Q2",1415,,
+"1CA_O","Capital transfers to other sectors","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q2","2024Q2",1375.7,"P","Provisional"
+"1CA_O","Capital transfers to other sectors","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q1","2025Q1",885.9,"P","Provisional"
+"1CA_O","Capital transfers to other sectors","A","Millions of euro","N","Gross data","Q","Quarterly","2022-Q4","2022Q4",1438,,
+"1CA_O","Capital transfers to other sectors","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q1","2023Q1",1103.9,,
+"1CA_O","Capital transfers to other sectors","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q4","2023Q4",1962.9,,
+"1CA_O","Capital transfers to other sectors","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q1","2024Q1",1006.3,"P","Provisional"
+"1CA_O","Capital transfers to other sectors","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q3","2024Q3",1205.8,"P","Provisional"
+"1CA_O","Capital transfers to other sectors","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q4","2024Q4",2043.8,"P","Provisional"
+"1CA_O","Capital transfers to other sectors","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q3","2025Q3",1395.8,"P","Provisional"
+"TOE","Expenditure","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q3","2022Q3",2.1,,
+"TOE","Expenditure","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q3","2023Q3",0.4,,
+"TOE","Expenditure","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q2","2025Q2",1.2,"P","Provisional"
+"TOE","Expenditure","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q2","2023Q2",1.7,,
+"TOE","Expenditure","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q2","2024Q2",2.2,"P","Provisional"
+"TOE","Expenditure","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q1","2025Q1",-0.2,"P","Provisional"
+"TOE","Expenditure","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q4","2022Q4",2.2,,
+"TOE","Expenditure","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q1","2023Q1",2.2,,
+"TOE","Expenditure","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q4","2023Q4",1.8,,
+"TOE","Expenditure","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q1","2024Q1",1.1,"P","Provisional"
+"TOE","Expenditure","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q3","2024Q3",0.3,"P","Provisional"
+"TOE","Expenditure","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q4","2024Q4",1.8,"P","Provisional"
+"TOE","Expenditure","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q3","2025Q3",1.9,"P","Provisional"
+"DTX_C","Corporations","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q3","2022Q3",5270,,
+"DTX_C","Corporations","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q3","2023Q3",6449.5,,
+"DTX_C","Corporations","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q2","2025Q2",6707.1,"P","Provisional"
+"DTX_C","Corporations","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q2","2023Q2",6167.4,,
+"DTX_C","Corporations","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q2","2024Q2",7017.9,"P","Provisional"
+"DTX_C","Corporations","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q1","2025Q1",6600.2,"P","Provisional"
+"DTX_C","Corporations","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q4","2022Q4",5922.6,,
+"DTX_C","Corporations","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q1","2023Q1",4814.8,,
+"DTX_C","Corporations","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q4","2023Q4",6325.7,,
+"DTX_C","Corporations","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q1","2024Q1",7052.6,"P","Provisional"
+"DTX_C","Corporations","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q3","2024Q3",6757.3,"P","Provisional"
+"DTX_C","Corporations","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q4","2024Q4",6773.9,"P","Provisional"
+"DTX_C","Corporations","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q3","2025Q3",6630.2,"P","Provisional"
+"TOR","Receipts","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q3","2022Q3",0.5,,
+"TOR","Receipts","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q3","2023Q3",2.2,,
+"TOR","Receipts","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q2","2025Q2",0.9,"P","Provisional"
+"TOR","Receipts","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q2","2023Q2",3.1,,
+"TOR","Receipts","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q2","2024Q2",0.4,"P","Provisional"
+"TOR","Receipts","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q1","2025Q1",-0.5,"P","Provisional"
+"TOR","Receipts","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q4","2022Q4",4.8,,
+"TOR","Receipts","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q1","2023Q1",-0.2,,
+"TOR","Receipts","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q4","2023Q4",0.5,,
+"TOR","Receipts","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q1","2024Q1",1.9,"P","Provisional"
+"TOR","Receipts","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q3","2024Q3",0.1,"P","Provisional"
+"TOR","Receipts","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q4","2024Q4",1.5,"P","Provisional"
+"TOR","Receipts","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q3","2025Q3",0.6,"P","Provisional"
+"INT_C","Interest charges","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q3","2022Q3",2200.9,,
+"INT_C","Interest charges","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q3","2023Q3",3012.6,,
+"INT_C","Interest charges","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q2","2025Q2",3644.4,"P","Provisional"
+"INT_C","Interest charges","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q2","2023Q2",2882.1,,
+"INT_C","Interest charges","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q2","2024Q2",3446.6,"P","Provisional"
+"INT_C","Interest charges","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q1","2025Q1",3569.7,"P","Provisional"
+"INT_C","Interest charges","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q4","2022Q4",2402.3,,
+"INT_C","Interest charges","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q1","2023Q1",2639,,
+"INT_C","Interest charges","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q4","2023Q4",3233.1,,
+"INT_C","Interest charges","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q1","2024Q1",3298.6,"P","Provisional"
+"INT_C","Interest charges","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q3","2024Q3",3457.3,"P","Provisional"
+"INT_C","Interest charges","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q4","2024Q4",3520.8,"P","Provisional"
+"INT_C","Interest charges","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q3","2025Q3",3754.3,"P","Provisional"
+"1SB","Social benefits","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q3","2022Q3",2.7,,
+"1SB","Social benefits","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q3","2023Q3",0.8,,
+"1SB","Social benefits","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q2","2025Q2",1.5,"P","Provisional"
+"1SB","Social benefits","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q2","2023Q2",0.7,,
+"1SB","Social benefits","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q2","2024Q2",1.9,"P","Provisional"
+"1SB","Social benefits","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q1","2025Q1",0.8,"P","Provisional"
+"1SB","Social benefits","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q4","2022Q4",1.7,,
+"1SB","Social benefits","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q1","2023Q1",2.6,,
+"1SB","Social benefits","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q4","2023Q4",2,,
+"1SB","Social benefits","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q1","2024Q1",1.4,"P","Provisional"
+"1SB","Social benefits","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q3","2024Q3",1.4,"P","Provisional"
+"1SB","Social benefits","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q4","2024Q4",1.3,"P","Provisional"
+"1SB","Social benefits","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q3","2025Q3",1.3,"P","Provisional"
+"KTX","Taxes on capital","A","Millions of euro","N","Gross data","Q","Quarterly","2022-Q3","2022Q3",912.9,,
+"KTX","Taxes on capital","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q3","2023Q3",884.3,,
+"KTX","Taxes on capital","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q2","2025Q2",1055.4,"P","Provisional"
+"KTX","Taxes on capital","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q2","2023Q2",1039,,
+"KTX","Taxes on capital","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q2","2024Q2",1036.3,"P","Provisional"
+"KTX","Taxes on capital","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q1","2025Q1",1105.8,"P","Provisional"
+"KTX","Taxes on capital","A","Millions of euro","N","Gross data","Q","Quarterly","2022-Q4","2022Q4",953.8,,
+"KTX","Taxes on capital","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q1","2023Q1",1101.8,,
+"KTX","Taxes on capital","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q4","2023Q4",933.5,,
+"KTX","Taxes on capital","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q1","2024Q1",1134.3,"P","Provisional"
+"KTX","Taxes on capital","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q3","2024Q3",1000.7,"P","Provisional"
+"KTX","Taxes on capital","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q4","2024Q4",1086.4,"P","Provisional"
+"KTX","Taxes on capital","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q3","2025Q3",1032.5,"P","Provisional"
+"KEX","Capital expenditure","A","Millions of euro","N","Gross data","Q","Quarterly","2022-Q3","2022Q3",5059.1,,
+"KEX","Capital expenditure","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q3","2023Q3",5452.8,,
+"KEX","Capital expenditure","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q2","2025Q2",5911,"P","Provisional"
+"KEX","Capital expenditure","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q2","2023Q2",5715.9,,
+"KEX","Capital expenditure","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q2","2024Q2",6229.5,"P","Provisional"
+"KEX","Capital expenditure","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q1","2025Q1",5821.6,"P","Provisional"
+"KEX","Capital expenditure","A","Millions of euro","N","Gross data","Q","Quarterly","2022-Q4","2022Q4",5809.9,,
+"KEX","Capital expenditure","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q1","2023Q1",5209.2,,
+"KEX","Capital expenditure","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q4","2023Q4",6847.1,,
+"KEX","Capital expenditure","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q1","2024Q1",5479.9,"P","Provisional"
+"KEX","Capital expenditure","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q3","2024Q3",5909.9,"P","Provisional"
+"KEX","Capital expenditure","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q4","2024Q4",7641.8,"P","Provisional"
+"KEX","Capital expenditure","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q3","2025Q3",6049.3,"P","Provisional"
+"CTE","Subsidies","A","Millions of euro","N","Gross data","Q","Quarterly","2022-Q3","2022Q3",5359.6,,
+"CTE","Subsidies","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q3","2023Q3",5597.5,,
+"CTE","Subsidies","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q2","2025Q2",5604.9,"P","Provisional"
+"CTE","Subsidies","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q2","2023Q2",5583.7,,
+"CTE","Subsidies","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q2","2024Q2",5445.2,"P","Provisional"
+"CTE","Subsidies","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q1","2025Q1",5544.4,"P","Provisional"
+"CTE","Subsidies","A","Millions of euro","N","Gross data","Q","Quarterly","2022-Q4","2022Q4",5424.3,,
+"CTE","Subsidies","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q1","2023Q1",5526,,
+"CTE","Subsidies","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q4","2023Q4",5567.4,,
+"CTE","Subsidies","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q1","2024Q1",5493.4,"P","Provisional"
+"CTE","Subsidies","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q3","2024Q3",5423,"P","Provisional"
+"CTE","Subsidies","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q4","2024Q4",5426.6,"P","Provisional"
+"CTE","Subsidies","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q3","2025Q3",5645.3,"P","Provisional"
+"DTX","Direct taxes","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q3","2022Q3",-0.1,,
+"DTX","Direct taxes","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q3","2023Q3",2.2,,
+"DTX","Direct taxes","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q2","2025Q2",0.5,"P","Provisional"
+"DTX","Direct taxes","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q2","2023Q2",8.1,,
+"DTX","Direct taxes","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q2","2024Q2",0.3,"P","Provisional"
+"DTX","Direct taxes","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q1","2025Q1",-2.3,"P","Provisional"
+"DTX","Direct taxes","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q4","2022Q4",7.8,,
+"DTX","Direct taxes","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q1","2023Q1",-5.8,,
+"DTX","Direct taxes","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q4","2023Q4",0.5,,
+"DTX","Direct taxes","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q1","2024Q1",4.4,"P","Provisional"
+"DTX","Direct taxes","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q3","2024Q3",-1.5,"P","Provisional"
+"DTX","Direct taxes","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q4","2024Q4",3.8,"P","Provisional"
+"DTX","Direct taxes","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q3","2025Q3",1.3,"P","Provisional"
+"1FP","Fiscal and parafiscal receipts","A","Millions of euro","N","Gross data","Q","Quarterly","2022-Q3","2022Q3",51554.1,,
+"1FP","Fiscal and parafiscal receipts","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q3","2023Q3",56452.7,,
+"1FP","Fiscal and parafiscal receipts","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q2","2025Q2",74181.5,"P","Provisional"
+"1FP","Fiscal and parafiscal receipts","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q2","2023Q2",68883,,
+"1FP","Fiscal and parafiscal receipts","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q2","2024Q2",72809.4,"P","Provisional"
+"1FP","Fiscal and parafiscal receipts","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q1","2025Q1",58187.8,"P","Provisional"
+"1FP","Fiscal and parafiscal receipts","A","Millions of euro","N","Gross data","Q","Quarterly","2022-Q4","2022Q4",67791.6,,
+"1FP","Fiscal and parafiscal receipts","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q1","2023Q1",54141,,
+"1FP","Fiscal and parafiscal receipts","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q4","2023Q4",71111.9,,
+"1FP","Fiscal and parafiscal receipts","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q1","2024Q1",57196.2,"P","Provisional"
+"1FP","Fiscal and parafiscal receipts","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q3","2024Q3",57857,"P","Provisional"
+"1FP","Fiscal and parafiscal receipts","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q4","2024Q4",74629.6,"P","Provisional"
+"1FP","Fiscal and parafiscal receipts","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q3","2025Q3",58916.6,"P","Provisional"
+"1IC","Intermediate consumption and paid taxes","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q3","2022Q3",4.2,,
+"1IC","Intermediate consumption and paid taxes","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q3","2023Q3",1.2,,
+"1IC","Intermediate consumption and paid taxes","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q2","2025Q2",0.8,"P","Provisional"
+"1IC","Intermediate consumption and paid taxes","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q2","2023Q2",4.2,,
+"1IC","Intermediate consumption and paid taxes","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q2","2024Q2",1.4,"P","Provisional"
+"1IC","Intermediate consumption and paid taxes","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q1","2025Q1",0.8,"P","Provisional"
+"1IC","Intermediate consumption and paid taxes","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q4","2022Q4",8.6,,
+"1IC","Intermediate consumption and paid taxes","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q1","2023Q1",-6.4,,
+"1IC","Intermediate consumption and paid taxes","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q4","2023Q4",0.4,,
+"1IC","Intermediate consumption and paid taxes","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q1","2024Q1",3.7,"P","Provisional"
+"1IC","Intermediate consumption and paid taxes","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q3","2024Q3",-1.1,"P","Provisional"
+"1IC","Intermediate consumption and paid taxes","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q4","2024Q4",-0.7,"P","Provisional"
+"1IC","Intermediate consumption and paid taxes","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q3","2025Q3",2.2,"P","Provisional"
+"TOR","Receipts","A","Millions of euro","N","Gross data","Q","Quarterly","2022-Q3","2022Q3",60943.4,,
+"TOR","Receipts","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q3","2023Q3",66995.8,,
+"TOR","Receipts","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q2","2025Q2",87471.5,"P","Provisional"
+"TOR","Receipts","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q2","2023Q2",80918.3,,
+"TOR","Receipts","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q2","2024Q2",85451.1,"P","Provisional"
+"TOR","Receipts","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q1","2025Q1",69261.8,"P","Provisional"
+"TOR","Receipts","A","Millions of euro","N","Gross data","Q","Quarterly","2022-Q4","2022Q4",77891.2,,
+"TOR","Receipts","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q1","2023Q1",64087.3,,
+"TOR","Receipts","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q4","2023Q4",81941.3,,
+"TOR","Receipts","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q1","2024Q1",67929.1,"P","Provisional"
+"TOR","Receipts","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q3","2024Q3",68995.3,"P","Provisional"
+"TOR","Receipts","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q4","2024Q4",85854.5,"P","Provisional"
+"TOR","Receipts","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q3","2025Q3",70470.4,"P","Provisional"
+"DTX_O","Other sectors","A","Millions of euro","N","Gross data","Q","Quarterly","2022-Q3","2022Q3",263.3,,
+"DTX_O","Other sectors","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q3","2023Q3",248.6,,
+"DTX_O","Other sectors","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q2","2025Q2",411.8,"P","Provisional"
+"DTX_O","Other sectors","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q2","2023Q2",380.1,,
+"DTX_O","Other sectors","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q2","2024Q2",407.1,"P","Provisional"
+"DTX_O","Other sectors","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q1","2025Q1",293.6,"P","Provisional"
+"DTX_O","Other sectors","A","Millions of euro","N","Gross data","Q","Quarterly","2022-Q4","2022Q4",395,,
+"DTX_O","Other sectors","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q1","2023Q1",276.5,,
+"DTX_O","Other sectors","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q4","2023Q4",391.9,,
+"DTX_O","Other sectors","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q1","2024Q1",261.8,"P","Provisional"
+"DTX_O","Other sectors","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q3","2024Q3",244.7,"P","Provisional"
+"DTX_O","Other sectors","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q4","2024Q4",411.4,"P","Provisional"
+"DTX_O","Other sectors","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q3","2025Q3",253.4,"P","Provisional"
+"1CT","Current transfers to the rest of the world (ROW)","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q3","2022Q3",1726.2,,
+"1CT","Current transfers to the rest of the world (ROW)","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q3","2023Q3",1599.2,,
+"1CT","Current transfers to the rest of the world (ROW)","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q2","2025Q2",1644.2,"P","Provisional"
+"1CT","Current transfers to the rest of the world (ROW)","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q2","2023Q2",1634.9,,
+"1CT","Current transfers to the rest of the world (ROW)","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q2","2024Q2",1888.6,"P","Provisional"
+"1CT","Current transfers to the rest of the world (ROW)","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q1","2025Q1",1494.1,"P","Provisional"
+"1CT","Current transfers to the rest of the world (ROW)","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q4","2022Q4",1618,,
+"1CT","Current transfers to the rest of the world (ROW)","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q1","2023Q1",1529.7,,
+"1CT","Current transfers to the rest of the world (ROW)","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q4","2023Q4",1459.8,,
+"1CT","Current transfers to the rest of the world (ROW)","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q1","2024Q1",1576.4,"P","Provisional"
+"1CT","Current transfers to the rest of the world (ROW)","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q3","2024Q3",1641.2,"P","Provisional"
+"1CT","Current transfers to the rest of the world (ROW)","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q4","2024Q4",1722.3,"P","Provisional"
+"1CT","Current transfers to the rest of the world (ROW)","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q3","2025Q3",2118.3,"P","Provisional"
+"CSG","Current sales of produced goods and services","A","Millions of euro","N","Gross data","Q","Quarterly","2022-Q3","2022Q3",4383.6,,
+"CSG","Current sales of produced goods and services","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q3","2023Q3",4655.5,,
+"CSG","Current sales of produced goods and services","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q2","2025Q2",5101.6,"P","Provisional"
+"CSG","Current sales of produced goods and services","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q2","2023Q2",4578.3,,
+"CSG","Current sales of produced goods and services","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q2","2024Q2",4914.7,"P","Provisional"
+"CSG","Current sales of produced goods and services","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q1","2025Q1",5063.8,"P","Provisional"
+"CSG","Current sales of produced goods and services","A","Millions of euro","N","Gross data","Q","Quarterly","2022-Q4","2022Q4",4459.3,,
+"CSG","Current sales of produced goods and services","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q1","2023Q1",4512.9,,
+"CSG","Current sales of produced goods and services","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q4","2023Q4",4744.6,,
+"CSG","Current sales of produced goods and services","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q1","2024Q1",4845.4,"P","Provisional"
+"CSG","Current sales of produced goods and services","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q3","2024Q3",4952.3,"P","Provisional"
+"CSG","Current sales of produced goods and services","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q4","2024Q4",4958.3,"P","Provisional"
+"CSG","Current sales of produced goods and services","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q3","2025Q3",5126.8,"P","Provisional"
+"ITX","Indirect taxes","A","Millions of euro","N","Gross data","Q","Quarterly","2022-Q3","2022Q3",16549.5,,
+"ITX","Indirect taxes","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q3","2023Q3",17960.5,,
+"ITX","Indirect taxes","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q2","2025Q2",18078.8,"P","Provisional"
+"ITX","Indirect taxes","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q2","2023Q2",17426.9,,
+"ITX","Indirect taxes","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q2","2024Q2",17406,"P","Provisional"
+"ITX","Indirect taxes","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q1","2025Q1",18306.1,"P","Provisional"
+"ITX","Indirect taxes","A","Millions of euro","N","Gross data","Q","Quarterly","2022-Q4","2022Q4",18921.2,,
+"ITX","Indirect taxes","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q1","2023Q1",18203.3,,
+"ITX","Indirect taxes","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q4","2023Q4",19480.8,,
+"ITX","Indirect taxes","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q1","2024Q1",18014.5,"P","Provisional"
+"ITX","Indirect taxes","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q3","2024Q3",17922.8,"P","Provisional"
+"ITX","Indirect taxes","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q4","2024Q4",19738.5,"P","Provisional"
+"ITX","Indirect taxes","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q3","2025Q3",18030.9,"P","Provisional"
+"SCI","Imputed social contributions","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q3","2022Q3",3045.7,,
+"SCI","Imputed social contributions","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q3","2023Q3",3276.3,,
+"SCI","Imputed social contributions","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q2","2025Q2",3504.9,"P","Provisional"
+"SCI","Imputed social contributions","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q2","2023Q2",3229.8,,
+"SCI","Imputed social contributions","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q2","2024Q2",3375.5,"P","Provisional"
+"SCI","Imputed social contributions","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q1","2025Q1",3477.5,"P","Provisional"
+"SCI","Imputed social contributions","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q4","2022Q4",3112.6,,
+"SCI","Imputed social contributions","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q1","2023Q1",3175.2,,
+"SCI","Imputed social contributions","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q4","2023Q4",3314.7,,
+"SCI","Imputed social contributions","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q1","2024Q1",3345.1,"P","Provisional"
+"SCI","Imputed social contributions","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q3","2024Q3",3406.1,"P","Provisional"
+"SCI","Imputed social contributions","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q4","2024Q4",3436.8,"P","Provisional"
+"SCI","Imputed social contributions","A","Millions of euro","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q3","2025Q3",3523.2,"P","Provisional"
+"DTX","Direct taxes","A","Millions of euro","N","Gross data","Q","Quarterly","2022-Q3","2022Q3",17572.6,,
+"DTX","Direct taxes","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q3","2023Q3",19443,,
+"DTX","Direct taxes","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q2","2025Q2",34380.7,"P","Provisional"
+"DTX","Direct taxes","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q2","2023Q2",31471.9,,
+"DTX","Direct taxes","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q2","2024Q2",34228.7,"P","Provisional"
+"DTX","Direct taxes","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q1","2025Q1",18976.5,"P","Provisional"
+"DTX","Direct taxes","A","Millions of euro","N","Gross data","Q","Quarterly","2022-Q4","2022Q4",27904.2,,
+"DTX","Direct taxes","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q1","2023Q1",16619,,
+"DTX","Direct taxes","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q4","2023Q4",28955.6,,
+"DTX","Direct taxes","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q1","2024Q1",18638.8,"P","Provisional"
+"DTX","Direct taxes","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q3","2024Q3",20211.3,"P","Provisional"
+"DTX","Direct taxes","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q4","2024Q4",31429.2,"P","Provisional"
+"DTX","Direct taxes","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q3","2025Q3",20712.1,"P","Provisional"
+"INT_C","Interest charges","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2022-Q3","2022Q3",0.7,,
+"INT_C","Interest charges","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2023-Q3","2023Q3",36.1,,
+"INT_C","Interest charges","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2025-Q2","2025Q2",6.9,"P","Provisional"
+"INT_C","Interest charges","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2023-Q2","2023Q2",39.5,,
+"INT_C","Interest charges","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2024-Q2","2024Q2",19.5,"P","Provisional"
+"INT_C","Interest charges","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2025-Q1","2025Q1",7.9,"P","Provisional"
+"INT_C","Interest charges","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2022-Q4","2022Q4",18,,
+"INT_C","Interest charges","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2023-Q1","2023Q1",27.3,,
+"INT_C","Interest charges","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2023-Q4","2023Q4",35.2,,
+"INT_C","Interest charges","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2024-Q1","2024Q1",24.8,"P","Provisional"
+"INT_C","Interest charges","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2024-Q3","2024Q3",14.6,"P","Provisional"
+"INT_C","Interest charges","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2024-Q4","2024Q4",9.5,"P","Provisional"
+"INT_C","Interest charges","P","Percentage changes compared with the same period of the previous year","N","Gross data","Q","Quarterly","2025-Q3","2025Q3",7.5,"P","Provisional"
+"SCA","Actual social contributions","A","Millions of euro","N","Gross data","Q","Quarterly","2022-Q3","2022Q3",16519.1,,
+"SCA","Actual social contributions","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q3","2023Q3",18164.9,,
+"SCA","Actual social contributions","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q2","2025Q2",20666.6,"P","Provisional"
+"SCA","Actual social contributions","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q2","2023Q2",18945.2,,
+"SCA","Actual social contributions","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q2","2024Q2",20138.4,"P","Provisional"
+"SCA","Actual social contributions","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q1","2025Q1",19799.4,"P","Provisional"
+"SCA","Actual social contributions","A","Millions of euro","N","Gross data","Q","Quarterly","2022-Q4","2022Q4",20012.4,,
+"SCA","Actual social contributions","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q1","2023Q1",18216.9,,
+"SCA","Actual social contributions","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q4","2023Q4",21742,,
+"SCA","Actual social contributions","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q1","2024Q1",19408.6,"P","Provisional"
+"SCA","Actual social contributions","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q3","2024Q3",18722.2,"P","Provisional"
+"SCA","Actual social contributions","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q4","2024Q4",22375.5,"P","Provisional"
+"SCA","Actual social contributions","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q3","2025Q3",19141.1,"P","Provisional"
+"DEF","Net lending (+) / Net borrowing (-)","A","Millions of euro","N","Gross data","Q","Quarterly","2022-Q3","2022Q3",-10787.8,,
+"DEF","Net lending (+) / Net borrowing (-)","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q3","2023Q3",-9420.9,,
+"DEF","Net lending (+) / Net borrowing (-)","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q2","2025Q2",-1172.9,"P","Provisional"
+"DEF","Net lending (+) / Net borrowing (-)","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q2","2023Q2",-247.6,,
+"DEF","Net lending (+) / Net borrowing (-)","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q2","2024Q2",-455.8,"P","Provisional"
+"DEF","Net lending (+) / Net borrowing (-)","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q1","2025Q1",-14701.9,"P","Provisional"
+"DEF","Net lending (+) / Net borrowing (-)","A","Millions of euro","N","Gross data","Q","Quarterly","2022-Q4","2022Q4",-681.2,,
+"DEF","Net lending (+) / Net borrowing (-)","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q1","2023Q1",-13107.5,,
+"DEF","Net lending (+) / Net borrowing (-)","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q4","2023Q4",-1359.1,,
+"DEF","Net lending (+) / Net borrowing (-)","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q1","2024Q1",-12852.7,"P","Provisional"
+"DEF","Net lending (+) / Net borrowing (-)","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q3","2024Q3",-11697.2,"P","Provisional"
+"DEF","Net lending (+) / Net borrowing (-)","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q4","2024Q4",-2051.8,"P","Provisional"
+"DEF","Net lending (+) / Net borrowing (-)","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q3","2025Q3",-14232.7,"P","Provisional"
+"CAO","Capital transfers from other sectors","A","Millions of euro","N","Gross data","Q","Quarterly","2022-Q3","2022Q3",231.1,,
+"CAO","Capital transfers from other sectors","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q3","2023Q3",239.3,,
+"CAO","Capital transfers from other sectors","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q2","2025Q2",214.1,"P","Provisional"
+"CAO","Capital transfers from other sectors","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q2","2023Q2",238.1,,
+"CAO","Capital transfers from other sectors","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q2","2024Q2",124.6,"P","Provisional"
+"CAO","Capital transfers from other sectors","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q1","2025Q1",117.5,"P","Provisional"
+"CAO","Capital transfers from other sectors","A","Millions of euro","N","Gross data","Q","Quarterly","2022-Q4","2022Q4",544.9,,
+"CAO","Capital transfers from other sectors","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q1","2023Q1",278.3,,
+"CAO","Capital transfers from other sectors","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q4","2023Q4",387.6,,
+"CAO","Capital transfers from other sectors","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q1","2024Q1",139.4,"P","Provisional"
+"CAO","Capital transfers from other sectors","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q3","2024Q3",153.4,"P","Provisional"
+"CAO","Capital transfers from other sectors","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q4","2024Q4",242.6,"P","Provisional"
+"CAO","Capital transfers from other sectors","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q3","2025Q3",191.4,"P","Provisional"
+"SCA","Actual social contributions","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q3","2022Q3",1.9,,
+"SCA","Actual social contributions","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q3","2023Q3",2.5,,
+"SCA","Actual social contributions","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q2","2025Q2",0.8,"P","Provisional"
+"SCA","Actual social contributions","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q2","2023Q2",2.4,,
+"SCA","Actual social contributions","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q2","2024Q2",1,"P","Provisional"
+"SCA","Actual social contributions","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q1","2025Q1",0.4,"P","Provisional"
+"SCA","Actual social contributions","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q4","2022Q4",2.9,,
+"SCA","Actual social contributions","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q1","2023Q1",1.4,,
+"SCA","Actual social contributions","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q4","2023Q4",1.1,,
+"SCA","Actual social contributions","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q1","2024Q1",0.9,"P","Provisional"
+"SCA","Actual social contributions","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q3","2024Q3",0.1,"P","Provisional"
+"SCA","Actual social contributions","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q4","2024Q4",0.8,"P","Provisional"
+"SCA","Actual social contributions","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q3","2025Q3",0.4,"P","Provisional"
+"INV","Gross fixed capital formation","A","Millions of euro","N","Gross data","Q","Quarterly","2022-Q3","2022Q3",3880.2,,
+"INV","Gross fixed capital formation","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q3","2023Q3",4318.3,,
+"INV","Gross fixed capital formation","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q2","2025Q2",4474,"P","Provisional"
+"INV","Gross fixed capital formation","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q2","2023Q2",4178.4,,
+"INV","Gross fixed capital formation","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q2","2024Q2",4759.7,"P","Provisional"
+"INV","Gross fixed capital formation","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q1","2025Q1",4846.5,"P","Provisional"
+"INV","Gross fixed capital formation","A","Millions of euro","N","Gross data","Q","Quarterly","2022-Q4","2022Q4",4204.1,,
+"INV","Gross fixed capital formation","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q1","2023Q1",3960.9,,
+"INV","Gross fixed capital formation","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q4","2023Q4",4795,,
+"INV","Gross fixed capital formation","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q1","2024Q1",4385.7,"P","Provisional"
+"INV","Gross fixed capital formation","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q3","2024Q3",4613.4,"P","Provisional"
+"INV","Gross fixed capital formation","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q4","2024Q4",5507.2,"P","Provisional"
+"INV","Gross fixed capital formation","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q3","2025Q3",4559.8,"P","Provisional"
+"ITX","Indirect taxes","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q3","2022Q3",0,,
+"ITX","Indirect taxes","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q3","2023Q3",1.9,,
+"ITX","Indirect taxes","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q2","2025Q2",1.1,"P","Provisional"
+"ITX","Indirect taxes","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q2","2023Q2",-1.9,,
+"ITX","Indirect taxes","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q2","2024Q2",-0.7,"P","Provisional"
+"ITX","Indirect taxes","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q1","2025Q1",1,"P","Provisional"
+"ITX","Indirect taxes","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q4","2022Q4",2.3,,
+"ITX","Indirect taxes","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q1","2023Q1",5.8,,
+"ITX","Indirect taxes","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q4","2023Q4",-1.9,,
+"ITX","Indirect taxes","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q1","2024Q1",0.9,"P","Provisional"
+"ITX","Indirect taxes","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q3","2024Q3",1.4,"P","Provisional"
+"ITX","Indirect taxes","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q4","2024Q4",-0.1,"P","Provisional"
+"ITX","Indirect taxes","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q3","2025Q3",-0.9,"P","Provisional"
+"OOR","Other receipts","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q3","2022Q3",0.1,,
+"OOR","Other receipts","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q3","2023Q3",1.9,,
+"OOR","Other receipts","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q2","2025Q2",1.7,"P","Provisional"
+"OOR","Other receipts","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q2","2023Q2",2.2,,
+"OOR","Other receipts","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q2","2024Q2",1.1,"P","Provisional"
+"OOR","Other receipts","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q1","2025Q1",-0.3,"P","Provisional"
+"OOR","Other receipts","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2022-Q4","2022Q4",6.1,,
+"OOR","Other receipts","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q1","2023Q1",-0.5,,
+"OOR","Other receipts","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2023-Q4","2023Q4",2.9,,
+"OOR","Other receipts","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q1","2024Q1",0.1,"P","Provisional"
+"OOR","Other receipts","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q3","2024Q3",1.7,"P","Provisional"
+"OOR","Other receipts","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2024-Q4","2024Q4",0.6,"P","Provisional"
+"OOR","Other receipts","P","Percentage changes compared with the same period of the previous year","Y","Seasonally and calendar adjusted data","Q","Quarterly","2025-Q3","2025Q3",1.4,"P","Provisional"
+"1IC","Intermediate consumption and paid taxes","A","Millions of euro","N","Gross data","Q","Quarterly","2022-Q3","2022Q3",5713.8,,
+"1IC","Intermediate consumption and paid taxes","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q3","2023Q3",6195.8,,
+"1IC","Intermediate consumption and paid taxes","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q2","2025Q2",6640.5,"P","Provisional"
+"1IC","Intermediate consumption and paid taxes","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q2","2023Q2",6192.2,,
+"1IC","Intermediate consumption and paid taxes","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q2","2024Q2",6684.9,"P","Provisional"
+"1IC","Intermediate consumption and paid taxes","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q1","2025Q1",6010.4,"P","Provisional"
+"1IC","Intermediate consumption and paid taxes","A","Millions of euro","N","Gross data","Q","Quarterly","2022-Q4","2022Q4",7699.9,,
+"1IC","Intermediate consumption and paid taxes","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q1","2023Q1",5402,,
+"1IC","Intermediate consumption and paid taxes","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q4","2023Q4",7653,,
+"1IC","Intermediate consumption and paid taxes","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q1","2024Q1",5916.1,"P","Provisional"
+"1IC","Intermediate consumption and paid taxes","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q3","2024Q3",6510.6,"P","Provisional"
+"1IC","Intermediate consumption and paid taxes","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q4","2024Q4",7875.1,"P","Provisional"
+"1IC","Intermediate consumption and paid taxes","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q3","2025Q3",6714.5,"P","Provisional"
+"COE","Compensation of employees","A","Millions of euro","N","Gross data","Q","Quarterly","2022-Q3","2022Q3",15930.3,,
+"COE","Compensation of employees","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q3","2023Q3",16957.6,,
+"COE","Compensation of employees","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q2","2025Q2",20931.2,"P","Provisional"
+"COE","Compensation of employees","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q2","2023Q2",19101.4,,
+"COE","Compensation of employees","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q2","2024Q2",20020.8,"P","Provisional"
+"COE","Compensation of employees","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q1","2025Q1",19489.2,"P","Provisional"
+"COE","Compensation of employees","A","Millions of euro","N","Gross data","Q","Quarterly","2022-Q4","2022Q4",18609.9,,
+"COE","Compensation of employees","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q1","2023Q1",17949.1,,
+"COE","Compensation of employees","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q4","2023Q4",19614.9,,
+"COE","Compensation of employees","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q1","2024Q1",18738.4,"P","Provisional"
+"COE","Compensation of employees","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q3","2024Q3",17940.6,"P","Provisional"
+"COE","Compensation of employees","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q4","2024Q4",20642.5,"P","Provisional"
+"COE","Compensation of employees","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q3","2025Q3",18543.3,"P","Provisional"
+"CUO","Current transfers from other sectors and received subsidies","A","Millions of euro","N","Gross data","Q","Quarterly","2022-Q3","2022Q3",1188.6,,
+"CUO","Current transfers from other sectors and received subsidies","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q3","2023Q3",1321,,
+"CUO","Current transfers from other sectors and received subsidies","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q2","2025Q2",1422.5,"P","Provisional"
+"CUO","Current transfers from other sectors and received subsidies","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q2","2023Q2",1283.6,,
+"CUO","Current transfers from other sectors and received subsidies","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q2","2024Q2",1388.4,"P","Provisional"
+"CUO","Current transfers from other sectors and received subsidies","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q1","2025Q1",1385,"P","Provisional"
+"CUO","Current transfers from other sectors and received subsidies","A","Millions of euro","N","Gross data","Q","Quarterly","2022-Q4","2022Q4",1228.7,,
+"CUO","Current transfers from other sectors and received subsidies","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q1","2023Q1",1222.2,,
+"CUO","Current transfers from other sectors and received subsidies","A","Millions of euro","N","Gross data","Q","Quarterly","2023-Q4","2023Q4",1336.7,,
+"CUO","Current transfers from other sectors and received subsidies","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q1","2024Q1",1341.9,"P","Provisional"
+"CUO","Current transfers from other sectors and received subsidies","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q3","2024Q3",1456,"P","Provisional"
+"CUO","Current transfers from other sectors and received subsidies","A","Millions of euro","N","Gross data","Q","Quarterly","2024-Q4","2024Q4",1413.5,"P","Provisional"
+"CUO","Current transfers from other sectors and received subsidies","A","Millions of euro","N","Gross data","Q","Quarterly","2025-Q3","2025Q3",1529.5,"P","Provisional"
